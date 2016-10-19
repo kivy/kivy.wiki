@@ -99,6 +99,7 @@
 * [[Tap the Highest-Free|https://play.google.com/store/apps/details?id=com.goonjsoftwares.tapthehighestfree]]: a 4 x 4 grid board game where 4 numbers appear at a time. You need to Tap the Highest.
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
 * [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:SQL Injection Vulnerability Detection in Websites - by TECHnHACK Production
+* [[Chicago Card Game|https://play.google.com/store/apps/details?id=net.roadtrip2001.kivychicago]]
 
 ## Kivy Apps in the Apple App Store
 
@@ -112,6 +113,7 @@
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
 * [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
+* [[Chicago Card Game|https://itunes.apple.com/us/app/chicago-card-game/id1148343291]]
 
 
 ## More Software Created Using Kivy
