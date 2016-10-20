@@ -92,3 +92,7 @@ Reference:
 
 https://developer.android.com/guide/webapps/webview.html
 https://developer.android.com/reference/android/webkit/WebView.html
+
+Example how to detach WebVew:
+
+https://github.com/suchyDev/Kivy-Dynamic-Screens-Template/blob/master/screens/screenwebview.py
