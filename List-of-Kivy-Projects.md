@@ -72,6 +72,7 @@
 * [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]]: Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 * [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
 * [[Panorama|https://play.google.com/store/apps/details?id=net.lefresnoy.paranoma]]: Online french catalog of Fresnoy current exhibition (updated each year)
+* [[Plane Spotter|https://play.google.com/store/apps/details?id=com.powertwenty.planespotter.planespotter]]: Enter the FAA registration number and see information about a plane
 * [[PinoyChat|https://play.google.com/store/apps/details?id=org.coresec.pinoychat]]: Mobile Chat rooms by Mark Anthony Pequeras
 * [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]]: A plane wave superposition using shaders
 * [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]]: A clone of the "numbers" game. A Puzzle type game.
