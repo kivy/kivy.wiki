@@ -136,7 +136,7 @@
 * [[Electrum|https://electrum.org/#android]]: A Bitcoin wallet for Android.
 * [[Segreto 3|https://github.com/anselm94/segreto-3]]: A simple secret ideating app with AES256 encryption and Flat UI themed
 * [[LinkArcheiver|https://github.com/Mohamad1994HD/LinkArchiever.git]]: Link Archeiver by Mohamad Al-hd
-* [[Chess Clock|https://github.com/baiatBun/Chess-Clock]]: Chess Clock
+* [[Chess Clock|https://github.com/engSERGIU/Chess-Clock]]: Chess Clock
 
 ## Videos of more Kivy Projects we found on YouTube
 
