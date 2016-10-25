@@ -79,6 +79,7 @@
 * [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
 * [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
 * [[Pyco|https://play.google.com/store/apps/details?id=org.rkibria.pyco]] by Raihan Kibria
+* [[Pyonic interpreter|https://play.google.com/store/apps/details?id=net.inclem.pyonicinterpreter]] A Python interpreter GUI
 * [[Qpython|http://play.google.com/store/apps/details?id=com.hipipal.qpyplus]]
 * [[Quizzn|https://play.google.com/store/apps/details?id=org.test.quizzn1_1]]: Android client for quizzn.com
 * [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]]: Android client for quizzn.com
