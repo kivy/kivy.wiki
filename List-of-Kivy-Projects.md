@@ -113,6 +113,7 @@
 * [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
+* [[PILOT Design Hostel & Bar|https://itunes.apple.com/us/developer/carva-network-sociedade-unipessoal/id1165045075]]: Hostel App by By Carva Network Sociedade Unipessoal Lda
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
 * [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
