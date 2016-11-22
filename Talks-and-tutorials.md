@@ -19,6 +19,7 @@
 * [Programming Mobile Apps with Python](https://ep2013.europython.eu/conference/talks/programming-mobile-apps-with-python) by Andreas Schreiber for EuroPython 2012
 * [Our Journey to Kivy](https://www.youtube.com/watch?v=Nn5Mms4oyGM) by Richard Larkin at PyConZA, 2013
 * [A mention in The Future of Python Keynote](https://youtu.be/d1a4Jbjc-vU?t=22m52s) by Jessica McKellar at Kiwi PyCon, 2013
+* [Kivy Showcase: a short exploration of how Kivy is changing the world](https://www.youtube.com/watch?v=kXLQ_7GGMnM) by Richard Larkin at PyConZA, 2015
 
 ##
 ##Comments
