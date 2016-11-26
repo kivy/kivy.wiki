@@ -20,7 +20,7 @@
 * [Our Journey to Kivy](https://www.youtube.com/watch?v=Nn5Mms4oyGM) by Richard Larkin at PyConZA, 2013
 * [A mention in The Future of Python Keynote](https://youtu.be/d1a4Jbjc-vU?t=22m52s) by Jessica McKellar at Kiwi PyCon, 2013
 * [Kivy Showcase: a short exploration of how Kivy is changing the world](https://www.youtube.com/watch?v=kXLQ_7GGMnM) by Richard Larkin at PyConZA, 2015
-* [Saving the world with Python and Kivy](https://www.youtube.com/watch?v=7pIn2TCw2Us&t=15m25shttps://www.youtube.com/watch?v=7pIn2TCw2Us&t=15m25s) Lightning talk by Kjell Wooding at Pycon 2016
+* [Saving the world with Python and Kivy](https://www.youtube.com/watch?v=7pIn2TCw2Us&t=15m25s) Lightning talk by Kjell Wooding at Pycon 2016
 
 ##
 ##Comments
