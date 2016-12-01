@@ -86,6 +86,7 @@
 * [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]]: Android client for quizzn.com
 * [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]]: Reversi Othello game
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
+* [[Rocket Kite|https://play.google.com/store/apps/details?id=rocketkite.rocketkite]]: Fly your rocket kite among the planets in this colorful space simulator (pure kivy). 
 * [[Roots|https://play.google.com/store/apps/details?id=fr.univlille3.roots]]: Re-discover hidden content of old book under glass (Exhibition application using image recognition/moodstocks). 
 * [[RuinRaier|https://play.google.com/store/apps/details?id=org.rkibria.ruinraider]] by Raihan Kibria
 * [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]]: Text to speech app
