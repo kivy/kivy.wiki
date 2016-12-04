@@ -1,7 +1,7 @@
 Goal: to start a Kivy service on bootup.
 
 I started with this as a sample app+service:
-http://kivy.org/planet/2014/01/building-a-background-application-on-android-with-kivy/
+https://blog.kivy.org/2014/01/building-a-background-application-on-android-with-kivy/
 and emptied the kv string so it has no gui.
 
 We need to listen to the boot complete event in Android, so your build must have permission = RECEIVE_BOOT_COMPLETED.
