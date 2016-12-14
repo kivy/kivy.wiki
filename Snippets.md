@@ -16,7 +16,7 @@ Use this section of the wiki to put your own snippet in the [[User Snippets]] pa
 * [[Sample Gestures]]
 * [[User Snippets]]
 * [[Working with Python threads inside a Kivy application]]
-* [[Deep Linking with iOS and Android]]
+
 
 ## Documentation
 
