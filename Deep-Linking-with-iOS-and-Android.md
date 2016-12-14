@@ -42,8 +42,7 @@ class TestApp(App):
 
         self.resuming = False
 
-    # Android (function name isn't crucial)
-    def on_new_intent(self, intent):
+    def android_message(self, intent):
         while self.resuming:
             sleep(0.1)
         intent_data = intent.getData()
@@ -51,8 +50,7 @@ class TestApp(App):
         # send full URI to a cross-platform function to process
         self.process_deep_link(uri)
 
-    # iOS (function name isn't crucial)        
-    def on_new_dropfile(self, window, uri):
+    def ios_message(self, window, uri):
         # send full URI to a cross-platform function to process
         self.process_deep_link(uri)
 
@@ -65,9 +63,9 @@ if __name__ == '__main__':
     app_instance = TestApp()
     if platform == 'android':
         import android.activity
-        android.activity.bind(on_new_intent=app_instance.on_new_intent)
+        android.activity.bind(on_new_intent=app_instance.android_message)
     elif platform == 'ios':
-        Window.bind(on_dropfile=app_instance.on_new_dropfile)
+        Window.bind(on_dropfile=app_instance.ios_message)
     app_instance.run()
 
 ```
