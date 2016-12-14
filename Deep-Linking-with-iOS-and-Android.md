@@ -11,7 +11,9 @@ Please note that this is not a complete, working app demo. You need to integrate
 
 ## Usage
 
-```
+```py
+#!python
+
 from kivy.app import App
 from kivy.core.window import Window
 
