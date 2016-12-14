@@ -20,6 +20,8 @@ from kivy.core.window import Window
 
 class TestApp(App):
 
+    resuming = False
+    
     def on_pause(self):
 
         #
