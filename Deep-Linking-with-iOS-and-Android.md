@@ -12,62 +12,59 @@ Please note that this is not a complete, working app demo. You need to integrate
 ## Usage
 
 ```
-#!python
-
-    from kivy.app import App
-    from kivy.core.window import Window
+from kivy.app import App
+from kivy.core.window import Window
 
 
-    class TestApp(App):
+class TestApp(App):
 
-        def on_pause(self):
+    def on_pause(self):
 
-            #
-            # Handle pause behavior here
-            #
-
-            # set resuming to True so on_new_intent will definitely wait for on_resume to finish
-            self.resuming = True
+        #
+        # Handle pause behavior here
+        #
+        # set resuming to True so on_new_intent will definitely wait for on_resume to finish
+        self.resuming = True
             
-            return True
+        return True
 
-        def on_resume(self):
-            # In case on_resume and on_new_intent are triggered at launch
-            self.resuming = True
+    def on_resume(self):
+        # In case on_resume and on_new_intent are triggered at launch
+        self.resuming = True
             
-            #
-            # Handle resume behavior here
-            #
+        #
+        # Handle resume behavior here
+        #
 
-            self.resuming = False
+        self.resuming = False
 
-        # Android (function name isn't crucial)
-        def on_new_intent(self, intent):
-            while self.resuming:
-                sleep(0.1)
-            intent_data = intent.getData()
-            uri = intent_data.toString()
-            # send full URI to a cross-platform function to process
-            self.process_deep_link(uri)
+    # Android (function name isn't crucial)
+    def on_new_intent(self, intent):
+        while self.resuming:
+            sleep(0.1)
+        intent_data = intent.getData()
+        uri = intent_data.toString()
+        # send full URI to a cross-platform function to process
+        self.process_deep_link(uri)
 
-        # iOS (function name isn't crucial)        
-        def on_new_dropfile(self, window, uri):
-            # send full URI to a cross-platform function to process
-            self.process_deep_link(uri)
+    # iOS (function name isn't crucial)        
+    def on_new_dropfile(self, window, uri):
+        # send full URI to a cross-platform function to process
+        self.process_deep_link(uri)
 
-        def process_deep_link(self, uri):
-            # Validate, parse, do things...
-            pass
+    def process_deep_link(self, uri):
+        # Validate, parse, do things...
+        pass
 
 
-    if __name__ == '__main__':
-        app_instance = TestApp()
-        if platform == 'android':
-            import android.activity
-            android.activity.bind(on_new_intent=app_instance.on_new_intent)
-        elif platform == 'ios':
-            Window.bind(on_dropfile=app_instance.on_new_dropfile)
-        app_instance.run()
+if __name__ == '__main__':
+    app_instance = TestApp()
+    if platform == 'android':
+        import android.activity
+        android.activity.bind(on_new_intent=app_instance.on_new_intent)
+    elif platform == 'ios':
+        Window.bind(on_dropfile=app_instance.on_new_dropfile)
+    app_instance.run()
 
 ```
 
