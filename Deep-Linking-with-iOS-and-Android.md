@@ -1,0 +1,58 @@
+Thanks to [Python for Dads](https://python4dads.wordpress.com/2014/07/23/kivy-receiving-android-intents/) for the Android tips and ideas for how to handle simultaneous launch of on_resume and on_new_intent.
+
+Also, for iOS you need to [Register a Custom URL Scheme](https://developer.apple.com/library/content/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Inter-AppCommunication/Inter-AppCommunication.html#//apple_ref/doc/uid/TP40007072-CH6-SW10), and you'll want to read up on [securing inter-app communication] (https://developer.apple.com/library/content/documentation/Security/Conceptual/SecureCodingGuide/Articles/ValidatingInput.html#//apple_ref/doc/uid/TP40007246)
+
+    from kivy.app import App
+    from kivy.core.window import Window
+
+
+    class TestApp(App):
+
+        def on_pause(self):
+
+            #
+            # Handle pause behavior here
+            #
+
+            # set resuming to True so on_new_intent will definitely wait for on_resume to finish
+            self.resuming = True
+            
+            return True
+
+        def on_resume(self):
+            # In case on_resume and on_new_intent are triggered at launch
+            self.resuming = True
+            
+            #
+            # Handle resume behavior here
+            #
+
+            self.resuming = False
+
+        # Android (function name isn't crucial)
+        def on_new_intent(self, intent):
+            while self.resuming:
+                sleep(0.1)
+            intent_data = intent.getData()
+            uri = intent_data.toString()
+            # send full URI to a cross-platform function to process
+            self.process_deep_link(uri)
+
+        # iOS (function name isn't crucial)        
+        def on_new_dropfile(self, window, uri):
+            # send full URI to a cross-platform function to process
+            self.process_deep_link(uri)
+
+        def process_deep_link(self, uri):
+            # Validate, parse, do things...
+            pass
+
+
+    if __name__ == '__main__':
+        app_instance = TestApp()
+        if platform == 'android':
+            import android.activity
+            android.activity.bind(on_new_intent=app_instance.on_new_intent)
+        elif platform == 'ios':
+            Window.bind(on_dropfile=app_instance.on_new_dropfile)
+        app_instance.run()
