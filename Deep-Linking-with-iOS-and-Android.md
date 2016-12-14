@@ -1,8 +1,18 @@
+## Summary
+
+* *author: Hunter Knight*
+* *kivy: >= 1.9.1*
+
 Thanks to [Python for Dads](https://python4dads.wordpress.com/2014/07/23/kivy-receiving-android-intents/) for the Android tips and ideas for how to handle simultaneous launch of on_resume and on_new_intent.
 
 Also, for iOS you need to [Register a Custom URL Scheme](https://developer.apple.com/library/content/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Inter-AppCommunication/Inter-AppCommunication.html#//apple_ref/doc/uid/TP40007072-CH6-SW10), and you'll want to read up on [securing inter-app communication] (https://developer.apple.com/library/content/documentation/Security/Conceptual/SecureCodingGuide/Articles/ValidatingInput.html#//apple_ref/doc/uid/TP40007246)
 
 Please note that this is not a complete, working app demo. You need to integrate the functionality of these methods, and particularly the bindings at the bottom during initialization.
+
+## Usage
+
+```
+#!python
 
     from kivy.app import App
     from kivy.core.window import Window
@@ -58,3 +68,6 @@ Please note that this is not a complete, working app demo. You need to integrate
         elif platform == 'ios':
             Window.bind(on_dropfile=app_instance.on_new_dropfile)
         app_instance.run()
+
+```
+
