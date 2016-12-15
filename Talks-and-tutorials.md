@@ -9,8 +9,9 @@
 * [Kivy crash course](https://www.youtube.com/watch?v=F7UKmK9eQLY) by Alexander Taylor (inclement), a series of youtube video tutorials.
 * [Building a Math Tutor with kivy](https://www.youtube.com/playlist?list=PL3kg5TcOuFlqHsEtDKneH56oHypWdHXwj) By Daniel Gopar, mini kivy series on youtube
 * [Kivy Application Series](https://www.youtube.com/playlist?list=PLQVvvaa0QuDe_l6XiJ40yGTEqIKugAdTy) by sentdex, mini kivy series on youtube
-* [Kivy Mobil Programlama] (http://kivy-tr.readthedocs.io) by Mustafa Başer, A Free book on Kivy Mobile Programming in Turkish.
+* [Kivy Mobil Programlama](http://kivy-tr.readthedocs.io) by Mustafa Başer, A Free book on Kivy Mobile Programming in Turkish.
 * [Game Development with Kivy](https://www.youtube.com/watch?v=U14P8gtjQmU) by Richard Jones. Pycon 2015 Tutorial session.
+* [3D with Kivy](https://www.youtube.com/playlist?list=PLP19bggXJC494N7o6DUDJJQ1djJi-k3V-) by Peter Badida (KeyWeeUsr), a series of video tutorials.
 
 ## More Kivy Talks
 
