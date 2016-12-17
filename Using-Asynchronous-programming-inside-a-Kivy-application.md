@@ -5,9 +5,7 @@
 
 Using an async style of programming is much easier to reason about than using threads. If you are using [good architecture](https://www.youtube.com/watch?v=o_TH-Y78tt4) it is possible to wrap all function calls from the gui to your main application in a decorator and no longer have to worry about any blocking issues. Fanning out work to multiple processes or threads is also possible.
 
-The async landscape for kivy is a bit lacking. The best option has been explained [here](https://github.com/kivy/kivy/issues/4799#event-897592498)
-
-Compare with [Working with threads in kivy](https://github.com/kivy/kivy/wiki/Working-with-Python-threads-inside-a-Kivy-application). While the complexity of the thread looks manageable, Sooner or later you will be bitten with buggy non deterministic behaviour and or deadlocks.
+The async landscape for kivy is a bit lacking. The best option has been explained [here.](https://github.com/kivy/kivy/issues/4799#event-897592498) Compare [Working with threads in kivy](https://github.com/kivy/kivy/wiki/Working-with-Python-threads-inside-a-Kivy-application). While the complexity of the thread looks manageable, Sooner or later you will be bitten with buggy non deterministic behaviour and or deadlocks.
 
 ## Usage
 
