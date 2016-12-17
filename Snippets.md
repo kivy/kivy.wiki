@@ -15,6 +15,7 @@ Use this section of the wiki to put your own snippet in the [[User Snippets]] pa
 * [[Embedding a Carousel inside a TabbedPanel]]
 * [[Sample Gestures]]
 * [[User Snippets]]
+* [[Using Asynchronous programming inside a Kivy application]]
 * [[Working with Python threads inside a Kivy application]]
 
 
