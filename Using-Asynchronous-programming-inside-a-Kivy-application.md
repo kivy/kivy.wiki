@@ -7,7 +7,7 @@ Using an async style of programming is much easier to reason about than using th
 
 The async landscape for kivy is a bit lacking. The best option has been explained [here.](https://github.com/kivy/kivy/issues/4799#event-897592498) Compare [Working with threads in kivy](https://github.com/kivy/kivy/wiki/Working-with-Python-threads-inside-a-Kivy-application). While the complexity of the thread looks manageable, Sooner or later you will be bitten with buggy non deterministic behaviour and or deadlocks.
 
-**Warning:** When using the async model with kivy, certain errors will crash kivy without a traceback. This is rather annoying and means you have to step through the code in a debugger (the exception will be raised in this case).
+**Warning:** When using the async model with kivy, certain errors will crash kivy without a traceback. This is rather annoying and means you have to step through the code in a debugger (the exception will be raised in this case). It is unknown if this is an issue with kivy or the async implementation.
 
 ## Usage
 
