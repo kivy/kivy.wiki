@@ -29,12 +29,13 @@ class TestApp(App):
         #
         # Handle pause behavior here
         #
-        # set resuming to True so on_new_intent will definitely wait for on_resume to finish
+        # set resuming to True so on_new_intent will definitely wait for on_resume 
+        # to finish
         self.resuming = True
 
-        # Important! on_dropfile events are not received while the event loop is paused! This ensures
-        # that the event loop will resume before any on_dropfile event is fired. Many Bothans died to 
-        # bring us this information...
+        # Important! on_dropfile events are not received while the event loop is 
+        # paused! This ensures that the event loop will resume before any 
+        # on_dropfile event is fired. Many Bothans died to  bring us this information...
         if platform == 'ios':
             if self.processing_uri:
                 self.processing_uri = False
