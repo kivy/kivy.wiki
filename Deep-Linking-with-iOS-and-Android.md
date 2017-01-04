@@ -37,6 +37,8 @@ class TestApp(App):
         # paused! This ensures that the event loop will resume before any 
         # on_dropfile event is fired. Many Bothans died to  bring us this information...
         if platform == 'ios':
+            # Set this to True elsewhere in your code if you are pausing to wait for a 
+            # deeplink redirect back to your app (e.g. after FB OAUTH)
             if self.processing_uri:
                 self.processing_uri = False
                 Clock.schedule_once(self.resume_tasks, -1)
