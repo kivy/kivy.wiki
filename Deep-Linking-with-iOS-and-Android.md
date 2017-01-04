@@ -16,11 +16,13 @@ Please note that this is not a complete, working app demo. You need to integrate
 
 from kivy.app import App
 from kivy.core.window import Window
+from kivy.clock import Clock
 
 
 class TestApp(App):
 
     resuming = False
+    processing_uri = False
     
     def on_pause(self):
 
@@ -29,8 +31,20 @@ class TestApp(App):
         #
         # set resuming to True so on_new_intent will definitely wait for on_resume to finish
         self.resuming = True
+
+        # Important! on_dropfile events are not received while the event loop is paused! This ensures
+        # that the event loop will resume before any on_dropfile event is fired. Many Bothans died to 
+        # bring us this information...
+        if platform == 'ios':
+            if self.processing_uri:
+                self.processing_uri = False
+                Clock.schedule_once(self.resume_tasks, -1)
+                Clock.schedule_once(self.on_resume, -1)
             
         return True
+
+    def resume_tasks(self, *args):
+        Window._pause_loop = False
 
     def on_resume(self):
         # In case on_resume and on_new_intent are triggered at launch
