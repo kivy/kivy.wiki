@@ -14,35 +14,47 @@ When you ask for help, remember that you are asking other busy people around the
     from kivy.lang import Builder
     from kivy.factory import Factory
     from kivy.uix.boxlayout import BoxLayout
-    
+
     kv = """
-    <NewB@Button>:
-        text: 'New button'
-    
+    #:import rand_float random.uniform
+
+
+    <CustomLabel@Label>:
+        canvas.before:
+            Color:
+                rgb: [rand_float(0.3, 0.7) for _ in range(3)]
+            Rectangle:
+                pos: self.pos
+                size: self.size
+        text: 'New label'
+
+
     <Test>:
-        orientation: 'vertical'
         Button:
-            text: 'Add a new button'
-            on_press: root.callback()
+            text: 'Add a new label'
+            on_press: root.add_label()
+        BoxLayout:
+            id: box
+            orientation: 'vertical'
     """
-    
-    Builder.load_string(kv)
-    
-    
+
+
     class Test(BoxLayout):
         def __init__(self, *args, **kwargs):
             super(Test, self).__init__(*args, **kwargs)
-            self.callback()
-    
-        def callback(self):
-            self.add_widget(Factory.NewB())
-    
-    
+            self.add_label()
+
+        def add_label(self):
+            self.ids.box.add_widget(Factory.CustomLabel())
+
+
     class TestApp(App):
         def build(self):
             return Test()
-    
+
+
     if __name__ == '__main__':
+        Builder.load_string(kv)
         TestApp().run()
 
     ```
