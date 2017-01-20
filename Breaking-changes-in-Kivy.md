@@ -8,4 +8,4 @@ This is a draft of API breaks which were merged in Kivy.
 [#4254](https://github.com/kivy/kivy/pull/4254) kivy.utils.platform is now a string and not a callable  
 [#4603](https://github.com/kivy/kivy/pull/4603) Made App.on_pause default to True  
 [#4819](https://github.com/kivy/kivy/pull/4819) Remove extension support  
-[#4224](https://github.com/kivy/kivy/issues/4224) Remove pygst (audio, video, camera), pygi (audio, video) and videocapture (camera) providers  
+[#4224](https://github.com/kivy/kivy/issues/4224) Remove pygst (audio, video, camera), gi (audio, video) and videocapture (camera) providers  
