@@ -46,4 +46,4 @@ and can instead compile normally.
 
 #. ``git clone https://github.com/kivy/kivy``
 
-\*The setuptools Python package version must be at least 24.0. according
+\*The setuptools Python package version must be at least 24.0. according to Python's `wiki <https://wiki.python.org/moin/WindowsCompilers>`_
