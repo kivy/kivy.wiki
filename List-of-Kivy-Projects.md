@@ -58,6 +58,7 @@
 * [[Exn Molecular Weight Calc|https://play.google.com/store/apps/details?id=com.motaj.mwcf]]
 * [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]: A warhammer mathhammer app, which works out the odds of which unit will win when fighting
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]: just another gem game
+* [[Gravity Ride|https://play.google.com/store/apps/details?id=org.test.spaceadv]]: Gather priceless space minerals, fight with gravity, exhibit your courage and strategic thinking 
 * [[Groundtruth|http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth]]: Tool for annotation of images with ground truth that can later be used for machine learning.
 * [[Heart-a-Tap|https://play.google.com/store/apps/details?id=org.test.taptapheart]]: simple tapping game
 * [[HungryFrog Free|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_free&hl=en]] and [[HungryFrog Full|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_full&hl=en]]: A simple fun frog game for young kids
