@@ -4,12 +4,12 @@ There are a lot of stumbling blocks for new users, that I want to streamline Kiv
 
 ## Basics
 
-P: Call multiple widgets at once in your code
+P: Call multiple widgets at once in your code  
 S: Copy the class name into the BoxLayout (or whatever) **without the colon**. The colon implies a root. Brackets around it imply a class. A 'bare word' (what you want) implies an instance of a class. 
 
 ## Data Control
 
-P: Pass data between screens
+P: Pass data between screens  
 S: (Needs a better solution) Create an attribute in the AppTitleApp(App) class. Update the property from one screen. Then, set the element on the other screen to contain data from the app attribute. A good metaphor for this might be volleyball. If you try to pass the ball direct between classes, you'll hit the net. Lob it over, and it'll reach the other side. 
 
 More to come
