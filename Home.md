@@ -37,6 +37,7 @@ At Kivy, we love code and coders so we want to help you. Feel free to ask questi
 * [The Kivy Users Forum](https://groups.google.com/forum/#!forum/kivy-users): Questions and answers for everyone 
 * [The Kivy Developers Forum](https://groups.google.com/forum/#!forum/kivy-dev): For devs wanting to discuss the Kivy framework development 
 * IRC: Join us at #Kivy on irc.freenode.net ([IRC Guidelines](http://freenode.net/channel_guidelines.shtml))
+* (New) Wiki: [Kivy Common Problems and Solutions](https://github.com/kivy/kivy/wiki/Kivy-Common-Problems-and-Solutions)
 
 # Miscellaneous
 
