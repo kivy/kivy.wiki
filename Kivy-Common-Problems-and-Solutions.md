@@ -2,17 +2,17 @@ There are a lot of stumbling blocks for new users, that I want to streamline Kiv
 
 # Common Problems and Solutions
 
-## Non-Coding/Thinking
-
-P: Don't really understand what you're trying to code.   
-S: Read this article--what a commenter called ['The Algorithm of Creation'](https://simpleprogrammer.com/2011/01/08/solving-problems-breaking-it-down/). (Not my blog, btw.)
-
 ## Basics
 
 P: Call multiple widgets at once in your code 
 S: Copy the class name into the BoxLayout (or whatever) **without the colon**. The colon implies a root. Brackets around it imply a class. A 'bare word' (what you want) implies an instance of a class.  
 
 (Note: This should probably be linked to a new page, but I'm testing out having <100-word P&S's directly on here.)
+
+## Non-Coding/Thinking
+
+P: Don't really understand what you're trying to code.   
+S: Read this article--what a commenter called ['The Algorithm of Creation'](https://simpleprogrammer.com/2011/01/08/solving-problems-breaking-it-down/). (Not my blog, btw.)
 
 ## Data Control
 
