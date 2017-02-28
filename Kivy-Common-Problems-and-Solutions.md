@@ -4,7 +4,7 @@ There are a lot of stumbling blocks for new users, that I want to streamline Kiv
 
 ## Non-Coding/Thinking
 
-P: Don't really understand what you're trying to code. 
+P: Don't really understand what you're trying to code.   
 S: Read this article--what a commenter called ['The Algorithm of Creation'](https://simpleprogrammer.com/2011/01/08/solving-problems-breaking-it-down/). (Not my blog, btw.)
 
 ## Basics
