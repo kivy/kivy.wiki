@@ -34,6 +34,7 @@
 * [Getting Python All Up in Your Mobile with Kivy](https://www.youtube.com/watch?v=YOhx-5BTcNc) by brousch at PyOhio 2014
 * [Kivy Showcase: a short exploration of how Kivy is changing the world](https://www.youtube.com/watch?v=kXLQ_7GGMnM) by Richard Larkin at PyConZA, 2015
 * [Saving the world with Python and Kivy](https://www.youtube.com/watch?v=7pIn2TCw2Us&t=15m25s) Lightning talk by Kjell Wooding at Pycon 2016
+* [Exploring Kivy in the classroom - GUI and App development for Python](https://www.youtube.com/watch?v=_1keMKArpOw) by Amanda Hogan at PyCon Australia, 2016
 
 ##
 ##Comments
