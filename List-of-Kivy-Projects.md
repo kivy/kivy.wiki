@@ -82,7 +82,7 @@
 * [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
 * [[Pyco|https://play.google.com/store/apps/details?id=org.rkibria.pyco]] by Raihan Kibria
 * [[Pyonic interpreter|https://play.google.com/store/apps/details?id=net.inclem.pyonicinterpreter]] A Python interpreter GUI
-* [[Qpython|http://play.google.com/store/apps/details?id=com.hipipal.qpyplus]]
+* [[Qpython|https://play.google.com/store/apps/details?id=org.qpython.qpy]]
 * [[Quizzn|https://play.google.com/store/apps/details?id=org.test.quizzn1_1]]: Android client for quizzn.com
 * [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]]: Android client for quizzn.com
 * [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]]: Reversi Othello game
