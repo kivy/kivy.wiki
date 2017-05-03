@@ -69,6 +69,7 @@
 * [[Match 3|https://play.google.com/store/apps/details?id=net.mechanicalcat.match3]]: match-3 gameplay distilled to its core
 * [[Mathsys|http://play.google.com/store/apps/details?id=org.thinktanks.mathsysalpha]]
 * [[Memo Robots|https://play.google.com/store/apps/details?id=com.revolunet.memorobots]]
+* [[MinusTimesMinus|https://play.google.com/store/apps/details?id=com.gmail.germanshepherdaresocute.minustimesminus]]: An educational math app (addition/multiplication of negative and positive numbers)
 * [[My 1st English By Listening|https://play.google.com/store/apps/details?id=org.tanbalabs.tanba.myfirstenglish]]: An introductory English program
 * [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]]: Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 * [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
