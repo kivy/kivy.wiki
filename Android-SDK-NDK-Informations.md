@@ -12,3 +12,4 @@ There is one rule to know: never use latest SDK without newer NDK released; This
 
 - SDK 20 / NDK 9c
 - SDK 20 / NDK 13b
+- SDK 20 / CrystaX NDK 10.3.2
