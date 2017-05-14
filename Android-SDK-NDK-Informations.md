@@ -1,3 +1,8 @@
+## What to use
+
+For Python 2: Check the section "Working SDK/NDK"; use Android SDK and NDK.
+For Python 3: you'll need to use Crystax NDK. However, on the latest version available, there is no way to get openssl and sqlite3 working. See https://github.com/kivy/python-for-android/pull/707 about it.
+
 ## Android SDK
 
 This is a list of Android SDK with some informations useful for us to track the issues with buildozer or python-for-android.
