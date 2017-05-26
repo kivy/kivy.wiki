@@ -71,6 +71,7 @@
 * [[Memo Robots|https://play.google.com/store/apps/details?id=com.revolunet.memorobots]]
 * [[MinusTimesMinus|https://play.google.com/store/apps/details?id=com.gmail.germanshepherdaresocute.minustimesminus]]: An educational math app (addition/multiplication of negative and positive numbers)
 * [[My 1st English By Listening|https://play.google.com/store/apps/details?id=org.tanbalabs.tanba.myfirstenglish]]: An introductory English program
+* [[MyPortfolio|https://play.google.com/store/apps/details?id=org.demaertelaere.myportfolio]]: MyPortfolio manages your financial portfolio of securities (stocks, funds, indexes, ...)
 * [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]]: Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 * [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
 * [[Panorama|https://play.google.com/store/apps/details?id=net.lefresnoy.paranoma]]: Online french catalog of Fresnoy current exhibition (updated each year)
