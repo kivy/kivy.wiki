@@ -9,6 +9,10 @@
 
 # Individual Blog Posts
 
+* 2017-06-02 :: [Texture management in Kivy using atlas](https://www.codementor.io/kiok46/theming-in-kivy-0-yt8c94mbb)
+* 2017-04-11 :: [Plyer: Platform independent compatibility layer](https://www.codementor.io/kiok46/plyer-platform-independent-compatibility-layer-6bz32colx)
+* 2017-01-31 :: [Customizing your Navigation Drawer in Kivy & KivyMD](https://www.codementor.io/kiok46/customize-navigation-in-kivy-kivymd-python-q01gm3hid)
+* 2017-01-02 :: [Beginner Kivy Tutorial: Basic Crash Course for Apps in Kivy](https://www.codementor.io/kiok46/beginner-kivy-tutorial-basic-crash-course-for-apps-in-kivy-y2ubiq0gz)
 * 2014-05-21 :: [[Tutorial] Android development with Python and Kivy – Introduction](http://bytedebugger.wordpress.com/2014/05/21/tutorial-android-development-with-python-and-kivy-introduction/)
 * 2014-05-09 :: [Theming in Kivy](http://programming.oreilly.com/2014/05/theming-in-kivy.html)
 * 2014-05-01 :: [eBook Review: Creating Apps in Kivy](http://www.blog.pythonlibrary.org/2014/05/01/ebook-review-creating-apps-in-kivy/)
