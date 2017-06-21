@@ -105,7 +105,7 @@
 * [[Sudoku|https://play.google.com/store/apps/details?id=com.giramostudio.sudoku]]
 * [[Tap the Highest-Free|https://play.google.com/store/apps/details?id=com.goonjsoftwares.tapthehighestfree]]: a 4 x 4 grid board game where 4 numbers appear at a time. You need to Tap the Highest.
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
-* [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:SQL Injection Vulnerability Detection in Websites - by TECHnHACK Production
+* [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:SQL Injection Vulnerability Detection in Websites - by Nisarg Jani
 * [[Chicago Card Game|https://play.google.com/store/apps/details?id=net.roadtrip2001.kivychicago]]
 
 ## Kivy Apps in the Apple App Store
