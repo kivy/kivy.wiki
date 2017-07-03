@@ -5,7 +5,7 @@ This document lays out how and when Kivy plans to drop Python 2 support from its
 
 Although Python 3 continues to steam ahead with new features frequently added such as asyncio, the usage of these features is often difficult or impossible in a codebase that still has to support python 2. Similarly, support of Python 2 and 3 simultaneously often requires the writing of convoluted code, especially where strings are involved.
 
-Historically, few libraries supported Python 3, so supporting Python 3 was a must. However, as Python 2 end of life (EOL) is in under [2.5 years](https://docs.python.org/devguide/#status-of-python-branches) and support for Python 3 is now widespread, talking of ending support for Python 2 in the kivy codebase makes sense.
+Historically, few libraries supported Python 3, so supporting Python 2 was a must. However, as Python 2 end of life (EOL) is in under [2.5 years](https://docs.python.org/devguide/#status-of-python-branches) and support for Python 3 is now widespread, talking of ending support for Python 2 in the kivy codebase makes sense.
 
 We would like to encourage kivy users to start switching to Python 3 so that when we do drop Python 2 support, it will cause the least amount of pain. To that end we are announcing well in advance given our normal planning timeline that ******we plan to make the last Python 2 compatible release around January 1st 2019******.
 
