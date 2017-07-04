@@ -16,5 +16,5 @@ You can find a similar statement from other Open Source projects [here](http://w
 # Timeline And TODO list
 
 - [ ] Make py4a fully Python 3 compatible (openssl).
-- [ ] Make kivy-ios Python 3 compatible.
-- [ ] Make last Python 2 release.
+- [ ] Make kivy-ios Python 3 compatible (contributions are welcome).
+- [ ] Make last Python 2 release, estimated around January 1st, 2019.
