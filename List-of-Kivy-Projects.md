@@ -104,6 +104,7 @@
 * [[Sudoku|https://play.google.com/store/apps/details?id=com.giramostudio.sudoku]]
 * [[Tap the Highest-Free|https://play.google.com/store/apps/details?id=com.goonjsoftwares.tapthehighestfree]]: a 4 x 4 grid board game where 4 numbers appear at a time. You need to Tap the Highest.
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
+* [[Trails|https://play.google.com/store/apps/details?id=org.codelexis.svcs.socialeapp]]: A productivity app that creates memories for you as you journey through life, and links you up with people you share personalities with on the network.
 * [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:SQL Injection Vulnerability Detection in Websites - by Nisarg Jani
 * [[Chicago Card Game|https://play.google.com/store/apps/details?id=net.roadtrip2001.kivychicago]]
 
@@ -127,7 +128,6 @@
 ## More Software Created Using Kivy
 
 * [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
-* [[Trails|https://play.google.com/store/apps/details?id=org.codelexis.svcs.socialeapp]] - The Memory Lane.
 * [[Museotouch|http://devocite.com/?page_id=406]]: open source software for browsing a museum collection
 * [[Salle Interactive Handicap|http://devocite.com/?page_id=51]] - an interactive room for disabled people using Kivy, Kinect, and OpenCV.
 * A program for exploring the history of Pierre and Marie Curie, currently part of an exhibit at the [[Curie Museum|http://curie.fr/en/fondation/curie-museum]] in Paris.
