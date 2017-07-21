@@ -97,7 +97,6 @@
 * [[SigmaWeb+|https://play.google.com/store/apps/details?id=org.drpexe.sigmawebplus]]
 * [[Sign Maker|https://play.google.com/store/apps/details?id=org.mercury.signmaker]]
 * [[SlideWords|https://play.google.com/store/apps/details?id=org.picty.slidewords&hl=en]]: A challenging word search puzzle game.
-* [[Sociale|https://play.google.com/store/apps/details?id=org.codelexis.svcs.socialeapp]]
 * [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]]: A Lotto Checker for South African Lotto players
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 * [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]:  game that aims at enhancing the visual perception and processing of simple arithmetic concepts
@@ -128,6 +127,7 @@
 ## More Software Created Using Kivy
 
 * [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
+* [[Trails|https://play.google.com/store/apps/details?id=org.codelexis.svcs.socialeapp]] - The Memory Lane.
 * [[Museotouch|http://devocite.com/?page_id=406]]: open source software for browsing a museum collection
 * [[Salle Interactive Handicap|http://devocite.com/?page_id=51]] - an interactive room for disabled people using Kivy, Kinect, and OpenCV.
 * A program for exploring the history of Pierre and Marie Curie, currently part of an exhibit at the [[Curie Museum|http://curie.fr/en/fondation/curie-museum]] in Paris.
