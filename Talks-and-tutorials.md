@@ -13,6 +13,7 @@
 * [Game Development with Kivy](https://www.youtube.com/watch?v=U14P8gtjQmU) by Richard Jones. Pycon 2015 Tutorial session.
 * [3D with Kivy](https://www.youtube.com/playlist?list=PLP19bggXJC494N7o6DUDJJQ1djJi-k3V-) by Peter Badida (KeyWeeUsr), a series of video tutorials.
 * [Kivy Tutorial](https://www.youtube.com/playlist?list=PLGLfVvz_LVvTAZ-OcNIXe05srJRXaJRd9) by Derek Banas
+* [KivyTips](https://www.youtube.com/playlist?list=PLP19bggXJC48NRifMtZeyNnhDDVrdvujb) by Peter Badida (KeyWeeUsr), a series of video tutorials highlighting less visible features and tricks.
 
 ## More Kivy Talks
 
