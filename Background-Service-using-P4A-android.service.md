@@ -1,4 +1,5 @@
 >Note: Last Updated 04SEP2017 in reference to changes for Kivy 1.10 and SDL2 boot strap.
+
 Create your service as normal in the folder service/ as main.py. 
 To make it a foreground service with a touchable notification; use the code below.
 ```python
