@@ -13,10 +13,10 @@
 ### Commands
 
 ```
-$ export P4A_RELEASE_KEYSTORE=keystore/<ALIAS>.keystore
+$ export P4A_RELEASE_KEYSTORE=keystore/<my-alias>.keystore
 $ export P4A_RELEASE_KEYSTORE_PASSWD=android
 $ export P4A_RELEASE_KEYALIAS_PASSWD=android
-$ export P4A_RELEASE_KEYALIAS=<ALIAS>
+$ export P4A_RELEASE_KEYALIAS=<my-alias>
 
 $ cd ~
 $ mkdir keystores
