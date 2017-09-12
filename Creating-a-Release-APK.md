@@ -1,6 +1,8 @@
 **Instructions for creating a signed, release APK, suitable for the Google Play Store**
 
+### Requirements
 
+You need to know about the Android APK signing process. If you do not, start by reading the official [Sign Your App](https://developer.android.com/studio/publish/app-signing.html) documentation.
 
 ### Fields
 
