@@ -74,6 +74,7 @@
 * [[MyPortfolio|https://play.google.com/store/apps/details?id=org.demaertelaere.myportfolio]]: MyPortfolio manages your financial portfolio of securities (stocks, funds, indexes, ...)
 * [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]]: Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
 * [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
+* [[OSAVA|https://play.google.com/store/apps/details?id=org.nsit.osava]]: Operating System Algorithms Visualization App
 * [[Panorama|https://play.google.com/store/apps/details?id=net.lefresnoy.paranoma]]: Online french catalog of Fresnoy current exhibition (updated each year)
 * [[PILOT Design Hostel & Bar|https://play.google.com/store/apps/details?id=com.carvanetwork.pilothostel&hl=en]]: Hostel App by By Carva Network Sociedade Unipessoal Lda
 * [[Plane Spotter|https://play.google.com/store/apps/details?id=com.powertwenty.planespotter.planespotter]]: Enter the FAA registration number and see information about a plane
