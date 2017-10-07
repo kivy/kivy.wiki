@@ -15,7 +15,7 @@ You need to know about the Android APK signing process. If you do not, start by 
 ### Commands
 
 ```
-$ export P4A_RELEASE_KEYSTORE=keystore/<my-alias>.keystore
+$ export P4A_RELEASE_KEYSTORE=~/keystores/<my-alias>.keystore
 $ export P4A_RELEASE_KEYSTORE_PASSWD=android
 $ export P4A_RELEASE_KEYALIAS_PASSWD=android
 $ export P4A_RELEASE_KEYALIAS=<my-alias>
