@@ -9,6 +9,8 @@
 
 # Individual Blog Posts
 
+* 2017-11-23 :: [Translation of Kivy documentation in Portuguese](http://excript.com/downloads/kivy-pt_br-excript.pdf)
+* 2017-11-23 :: [Explaination abot Kivy in Portuguese](http://excript.com/python/kivy.html)
 * 2017-06-02 :: [Texture management in Kivy using atlas](https://www.codementor.io/kiok46/theming-in-kivy-0-yt8c94mbb)
 * 2017-04-11 :: [Plyer: Platform independent compatibility layer](https://www.codementor.io/kiok46/plyer-platform-independent-compatibility-layer-6bz32colx)
 * 2017-01-31 :: [Customizing your Navigation Drawer in Kivy & KivyMD](https://www.codementor.io/kiok46/customize-navigation-in-kivy-kivymd-python-q01gm3hid)
