@@ -19,7 +19,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 # Gaming
 
 * [KivEnt](http://www.kivent.org): an Entity Based Game Engine for Kivy by Kovak
-* [[Tile-Based Maps & Movement|Tiled-Maps-&-Tile-Based-Movement]]: Get up and running with a simple Tiled map.
+* [Tiled Maps & Tile Based Movement](https://github.com/kivy/kivy/wiki/Tiled-Maps-&-Tile-Based-Movement): Get up and running with a simple Tiled map.
 
 # Mobiles
 
