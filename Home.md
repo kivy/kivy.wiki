@@ -44,6 +44,7 @@ At Kivy, we love code and coders so we want to help you. Feel free to ask questi
 * [Theming Kivy](https://github.com/kivy/kivy/wiki/Theming-Kivy) - Various approaches and guides to theming your Kivy app.
 * [Kivy Artwork](https://github.com/Zen-CODE/kivybits/tree/master/Artwork) - A small collection of Kivy Logo's and wallpapers.
 * [Kivy Technical FAQ](https://github.com/kivy/kivy/wiki/Kivy-Technical-FAQ) - A place to document Kivy tips, tricks, hacks, etc., in FAQ format.
+* [[Kv language preprocessing]]: Enhancing kvlang via pyexpander.
 
 # Development
 
