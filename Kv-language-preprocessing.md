@@ -1,6 +1,6 @@
 # General 
 
-Following the principle of "separation of concerns" kvlang enales a clean
+Following the principle of "separation of concerns" kvlang enables a clean
 separatation of the user interface definition,"the dashboard", from the
 rest of the code, "the engine". However, when the user interface is
 configurable, kvlang is inadequate. Rather than create a *.kv / *.py mix
