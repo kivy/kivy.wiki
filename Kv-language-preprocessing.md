@@ -1,34 +1,35 @@
-# General 
+# Brief 
 
-Following the principle of "separation of concerns" kvlang enables a clean
-separatation of the user interface definition,"the dashboard", from the
-rest of the code, "the engine". However, when the user interface is
-configurable, kvlang is inadequate. Rather than create a *.kv / *.py mix
-the following method that uses the
-[pyexpander](http://pyexpander.sourceforge.net/ "preprocessor") module let
-us do "everything" within the kvlang file.
+Following the principle of [separation of
+concerns](https://en.wikipedia.org/wiki/Separation_of_concerns "visit
+wikipedia") kvlang enables separation of the GUI (Graphical User Inerface)
+definition, "the dashboard", from the general code, "the engine". However,
+when the GUI is user configurable, kvlang alone is inadequate for its fixed
+graphical description. Rather than create a *.kv / *.py mix the following
+method that uses the [pyexpander preprocessor
+module](http://pyexpander.sourceforge.net/ "visit project home page") let
+us do "everything" within the .kv file.
 
-For comments contact [ixew](https://github.com/wexi).
+For comments contact: [ixew](https://github.com/wexi)
 
 # Software versions
 
-The following has been tested with kivy 1.10.0 (400) and pyexpander 1.8.0
-(1).
+The following example is current with kivy 1.10.0 (405) and pyexpander
+1.8.3 (1).
 
+# project.py example
 
-# project.py pieces
-
-  * Since pyexpander.expand() output goes to sys.stdout we need to capture it.
-  * Thanks to kivy.lang Builder use of kivy.context we can modify the Builder instance.
+Thanks to kivy.context we can modify the kivy.lang Builder
+**instance**. Note that the ExpanderBuilder instance operates on the same
+objects which the Builder earlier created when processing the default
+style.kv.
 
 ``` python
 from kivy.context import get_current_context
 from kivy.lang.builder import Builder, BuilderBase
 
 from copy import copy
-from contextlib import contextmanager
-from StringIO import StringIO
-from pyexpander.lib import expand
+from pyexpander.lib import expandToStr
 
 # ...
 
@@ -43,13 +44,9 @@ class ExpanderBuilder(BuilderBase):
         self.rulectx = builder.rulectx
 
     def load_string(self, string, **kwargs):
-        config = self.app.config
-        out = StringIO()
-        with redirect_stdout(out):
-            expand(string, external_definitions={'config': config})
-        output = out.getvalue()
-        out.close()
-        return super(ExpanderBuilder, self).load_string(output, **kwargs)
+        defs = {'config': self.app.config}
+        xstring = expandToStr(string, external_definitions=defs)[0]
+        return super(ExpanderBuilder, self).load_string(xstring, **kwargs)
 
 
 class ProjectApp(App):
