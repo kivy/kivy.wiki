@@ -66,4 +66,16 @@ Done!
 
 ##Comments
 ########
-Add your comments here 
+Add your comments here
+
+Here are part of the required imports:
+from kivy.uix.settings import SettingOptions
+from kivy.uix.gridlayout import GridLayout
+from kivy.uix.scrollview import ScrollView
+from kivy.uix.widget import Widget
+from kivy.uix.togglebutton import ToggleButton
+from kivy.uix.settings import SettingSpacer
+from kivy.uix.button import Button
+from kivy.metrics import dp
+
+ 
