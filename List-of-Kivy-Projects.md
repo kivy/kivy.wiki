@@ -35,6 +35,7 @@
 
 ## Kivy Apps on Google Play
 
+* [[Game of Thrones CORRAL|https://play.google.com/store/apps/details?id=com.gotcorral.android.gotcorral1]]: Game of Thrones info and trivia - with all related data points linked together 
 * [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]: a python version of the game 2048
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
