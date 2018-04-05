@@ -6,7 +6,7 @@
 * [tutorial](http://urtalk.kpoint.com/kapsule/gcc-5ad9712e-5337-405c-9fb3-e5ff63a3ccd4) by Jorge at PyCon India
 * [talks given](http://kivy.org/#aboutus) by the Kivy Team
 * [Creating Desktop and Mobile Apps with Python](Http://pyvideo.org/video/2259/kivy-creating-desktop-and-mobile-apps-with-pyth) by brousch at PyOhio 2013
-* [Kivy crash course](https://www.youtube.com/watch?v=F7UKmK9eQLY) by Alexander Taylor (inclement), a series of youtube video tutorials.
+* [Kivy crash course](https://www.youtube.com/playlist?list=PLdNh1e1kmiPP4YApJm8ENK2yMlwF1_edq) by Alexander Taylor (inclement), a series of youtube video tutorials.
 * [Building a Math Tutor with kivy](https://www.youtube.com/playlist?list=PL3kg5TcOuFlqHsEtDKneH56oHypWdHXwj) By Daniel Gopar, mini kivy series on youtube
 * [Kivy Application Series](https://www.youtube.com/playlist?list=PLQVvvaa0QuDe_l6XiJ40yGTEqIKugAdTy) by sentdex, mini kivy series on youtube
 * [Kivy Mobil Programlama](http://kivy-tr.readthedocs.io) by Mustafa Başer, A Free book on Kivy Mobile Programming in Turkish.
