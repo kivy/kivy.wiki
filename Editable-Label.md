@@ -54,4 +54,5 @@ class EditableLabel(Label):
 ```
 
 ##Comments
-Add your comments here
+Add your comments here:
+* there is a bug if the initial text is an empty string.
