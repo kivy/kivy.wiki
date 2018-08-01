@@ -100,6 +100,7 @@
 * [[SigmaWeb+|https://play.google.com/store/apps/details?id=org.drpexe.sigmawebplus]]
 * [[Sign Maker|https://play.google.com/store/apps/details?id=org.mercury.signmaker]]
 * [[SlideWords|https://play.google.com/store/apps/details?id=org.picty.slidewords&hl=en]]: A challenging word search puzzle game.
+* [[Smite Damage Calculator|https://play.google.com/store/apps/details?id=org.helio.cikh]]: A calculator for a MOBA game.
 * [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]]: A Lotto Checker for South African Lotto players
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 * [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]:  game that aims at enhancing the visual perception and processing of simple arithmetic concepts
