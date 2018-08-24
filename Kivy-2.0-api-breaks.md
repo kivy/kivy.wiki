@@ -5,9 +5,11 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 ## Global
 
 - Kivy is invasive at import: install root logger, configure few things, create window gl if needed, etc. Find a way to move to something less invasive, if possible.
+- Make kivy command-line options co-exist with other projects (right now it tries to eat everything).
 
 ## Widgets
 
+- Find a way to more explicitly register widget classes if desired so we can drop the metaclass baseclass. E.g. require to decorate the class for it to be registered with factory, rather than happening automatically.
 - `ModalView.background` / `ModelView.background_color` inconsistency: the `background_color` doesn't control the `background` image.
   - `background_color` should be linked to `background`, and introduce `window_color` for the color of the window layer.
 - TextInput:
