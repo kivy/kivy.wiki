@@ -6,6 +6,7 @@ This page is not a wishlist for new features of kivy, it's here to document API 
 
 - Kivy is invasive at import: install root logger, configure few things, create window gl if needed, etc. Find a way to move to something less invasive, if possible.
 - Make kivy command-line options co-exist with other projects (right now it tries to eat everything).
+- Remove `KIVY_DOC` as a conditional import. We should not have to conditionally define classes.
 
 ## Widgets
 
