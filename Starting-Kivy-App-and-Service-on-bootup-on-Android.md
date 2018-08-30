@@ -9,7 +9,7 @@ It's assumed that you already know how to create a service using [Python-for-And
             print "myapp service"
             sleep(5)
 
-We need to listen to the boot complete event in Android, so your build must have permission = RECEIVE_BOOT_COMPLETED.
+We need to listen to the boot complete event in Android, so add "RECEIVE_BOOT_COMPLETED" in your buildozer.spec file under android.permissions
 
 A BroadcastReceiver is required to listen to this event. As there is no way that I know of for the build to input such a receiver in the AndroidManifest.xml, you need to alter AndroidManifest.tmpl.xml (`<PROJECT FOLDER>/.buildozer/android/platform/build/dists/<PROJECT NAME>/templates/AndroidManifest.tmpl.xml`) with the following as a direct child of `<application>`:
 
@@ -38,7 +38,7 @@ Here is MyBroadcastReceiver.java that starts Kivy App (not Service!):
         }
     }
 
-Here org.myproject.myapp is the package in question specified in your build parameters. Note that FLAG_ACTIVITY_NEW_TASK must be used as we are starting from boot and our app hasn't started yet. Place the Java file in ('<PROJECT FOLDER>/.buildozer/android/platform/build/dists/<PROJECT NAME>/src/main/java/<PACKAGE>/<DOMAIN>/<NAME>/') folder.
+Here org.myproject.myapp is the package in question specified in your build parameters. Note that FLAG_ACTIVITY_NEW_TASK must be used as we are starting from boot and our app hasn't started yet. Place the Java file in ('PROJECT FOLDER>/.buildozer/android/platform/build/dists/PROJECT NAME/src/main/java/PACKAGE DOMAIN/PACKAGE DOMAIN/PROJECT NAME/') folder. The last three folders of your file path should be your package domain + name, eg: org/myproject/myapp/. If all is correct your ServiceMyservice file should also fall under the myapp folder, just for some reference.
 
 Well, this code start the app but not the service. But usually we need to start the background service and not the app. This is also quite simple if you know what to do. Exactly we need to start the service instead of activity and put some extras:
 
