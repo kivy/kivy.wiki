@@ -38,7 +38,7 @@ Here is MyBroadcastReceiver.java that starts Kivy App (not Service!):
         }
     }
 
-Here org.myproject.myapp is the package in question specified in your build parameters. Note that FLAG_ACTIVITY_NEW_TASK must be used as we are starting from boot and our app hasn't started yet. Place the Java file in `<PROJECT FOLDER>/.buildozer/android/platform/build/dists/<PROJECT NAME>/src/` folder.
+Here org.myproject.myapp is the package in question specified in your build parameters. Note that FLAG_ACTIVITY_NEW_TASK must be used as we are starting from boot and our app hasn't started yet. Place the Java file in `<PROJECT FOLDER>/.buildozer/android/platform/build/dists/<PROJECT NAME>/src/main/java/<PACKAGE>/<DOMAIN>/<NAME>/ folder.
 
 Well, this code start the app but not the service. But usually we need to start the background service and not the app. This is also quite simple if you know what to do. Exactly we need to start the service instead of activity and put some extras:
 
