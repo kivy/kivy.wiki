@@ -166,6 +166,10 @@ if __name__ == '__main__':
 ```
 
 ##Comments
+
 # Section for user comments
 
 Why must OpenGL operations be done in the main thread? Is it possible to have a main control/adapter thread that opens a thread for kivy and a thread for model operations?
+
+> The @mainthread is not necessarily the main thread but the thread that creates the kivy app to run.
+> Despite this unfavorable limitation, a companion thread would suffice for other non-kivy event processing and interacts with kivy UI through @mainthread or clock scheduling.
