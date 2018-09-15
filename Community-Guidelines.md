@@ -1,4 +1,4 @@
-# Asking for help on [#kivy](https://webchat.freenode.net/?nick=kvuser&channels=kivy) and [kivy-users](https://groups.google.com/group/kivy-users)
+# Asking for help
 
 When you ask for help, remember that you are asking other busy people around the world to give you free help. If you respect their time, it is far more likely you will find the answer you want. Following these guidelines will reduce the amount of time it takes for someone to look through your code and help you which greatly increases the chances of you getting helped:
 
@@ -65,7 +65,7 @@ When you ask for help, remember that you are asking other busy people around the
 
 5. If your code follows [PEP8](http://legacy.python.org/dev/peps/pep-0008/) you will most likely receive a quicker answer.
 
-6. Be specific and have code and/or logs (whichever is appropriate). The Kivy community is in and out all day. It may be that someone is not around who can answer immediately, but they will probably come along within the next 24 hours. Stick around in IRC after asking your question. It is no fun to spend time answering a question only to look and see that they have left the channel and may never get the answer.
+6. Be specific and have code and/or logs (whichever is appropriate). The Kivy community is in and out all day. It may be that someone is not around who can answer immediately, but they will probably come along within the next 24 hours. Stick around after asking your question. It is no fun to spend time answering a question only to look and see that they have left and may never get the answer.
 
 # Conversation guidelines
 
@@ -73,7 +73,7 @@ When you ask for help, remember that you are asking other busy people around the
 
 2. Please use English for all your messages.
 
-3. Avoid topics that may make others uncomfortable or that are excessively incendiary. #kivy is a community for learning and troubleshooting. There are other places for discussions on sex, drugs, politics, religion, and anything else you can think of to talk about that could potentially be uncomfortable or inflammatory in nature for others.
+3. Avoid topics that may make others uncomfortable or that are excessively incendiary. This is a community for learning and troubleshooting. There are other places for discussions on sex, drugs, politics, religion, and anything else you can think of to talk about that could potentially be uncomfortable or inflammatory in nature for others.
 
 4. Also avoid:
  * Racial epithets of any kind regardless of context
