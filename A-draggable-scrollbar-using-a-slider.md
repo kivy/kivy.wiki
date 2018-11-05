@@ -1,4 +1,4 @@
-##Summary
+## Summary
 A Draggable Scrollbar using a Slider
 
 * *author: Crust3*
@@ -10,7 +10,7 @@ A Draggable Scrollbar using a Slider
 
 ## Files
 
-####DraggableScrollbar.py
+#### DraggableScrollbar.py
 
 ```py
 #!python
