@@ -55,6 +55,7 @@ class SettingScrollOptions(SettingOptions):
 
 ```
 #!python
+        from kivy.uix.settings import Settings
 
         Setting = Settings()
         settings.register_type('scrolloptions', SettingScrollOptions)
@@ -77,5 +78,6 @@ from kivy.uix.togglebutton import ToggleButton
 from kivy.uix.settings import SettingSpacer
 from kivy.uix.button import Button
 from kivy.metrics import dp
+from kivy.uix.popup import Popup
 
  
