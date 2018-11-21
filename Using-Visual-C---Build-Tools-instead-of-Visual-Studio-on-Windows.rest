@@ -2,7 +2,7 @@ MSVC
 ~~~~
 
 .. |msvc| replace:: Visual C++ Build Tools
-.. _msvc: http://landinghub.visualstudio.com/visual-cpp-build-tools
+.. _msvc: https://visualstudio.microsoft.com/fr/visual-cpp-build-tools/
 
 Environment
 ^^^^^^^^^^^
@@ -13,7 +13,7 @@ actually used compiler is basically the same. Visual C++ Build Tools is the smal
 among all of them. If you already have Visual Studio 2015 you do not need this guide
 and can instead compile normally.
 
-#. Get |msvc|_ (~5GB total size)
+#. Get |msvc|_ (~5GB total size) and install the following components from the "visual c++ build tools" section: "Windows 10 SDK (version)", "Visual C++ tools for CMake", "C++/CLI support", "VC++ 2015.3 v14.00 (v140) toolset for desktop)". 
 #. Open ``cmd.exe`` in `<python.exe folder>` (`shift` + right click)
 #. Upgrade pip and setuptools*
 #. Get sdl2 and glew DLLs and headers::
