@@ -1,0 +1,1 @@
+moved to [here](https://github.com/kivy/kivy/wiki/Android-SDK-NDK-Informations)
