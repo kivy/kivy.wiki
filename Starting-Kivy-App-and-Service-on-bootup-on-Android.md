@@ -67,3 +67,6 @@ Well, this code start the app but not the service. But usually we need to start 
     }
 
 That's all.
+
+---
+Question: What contents is the ServiceMyservice.java ? Where should it be put? Can't google out an answer.
