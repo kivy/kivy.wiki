@@ -1,1 +1,0 @@
-What contents is the ServiceMyservice.java file ?
