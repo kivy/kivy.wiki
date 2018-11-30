@@ -69,4 +69,8 @@ Well, this code start the app but not the service. But usually we need to start 
 That's all.
 
 ---
-Question: What contents is the ServiceMyservice.java ? Where should it be put? Can't google out an answer.
+Question: What contents is the ServiceMyservice.java ? Where should it be put? Can't google out an answer. And should I still have to start the service in PythonActivity (i.e. main.py) like this:
+
+    service = autoclass('org.test.myapp.ServiceMyservice')
+    mActivity = autoclass('org.kivy.android.PythonActivity').mActivity
+    service.start(mActivity, "")
