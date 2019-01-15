@@ -127,6 +127,7 @@
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 * [[Chicago Card Game|https://itunes.apple.com/us/app/chicago-card-game/id1148343291]]
 * [[Sadpanda Reader|https://itunes.apple.com/us/app/sadpanda-reader/id1166320655?ls=1&mt=8]]: A niche indie-manga reader!
+* [[Chess Clock (by Erik Sandberg)|https://itunes.apple.com/us/app/chess-clock-by-erik-sandberg/id1447899935]]: A simple, stylish chess clock!
 
 
 ## More Software Created Using Kivy
