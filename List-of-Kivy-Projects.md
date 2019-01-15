@@ -117,6 +117,7 @@
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[Barly - Find Beer You'll Love|https://itunes.apple.com/us/app/id1090690066]]
+* [[Chess Clock (by Erik Sandberg)|https://itunes.apple.com/us/app/chess-clock-by-erik-sandberg/id1447899935]]: A simple, stylish chess clock (available in U.S. App Store)!
 * [[ColorfulSum|https://itunes.apple.com/jp/app/id1121897519]]
 * [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
@@ -127,7 +128,7 @@
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 * [[Chicago Card Game|https://itunes.apple.com/us/app/chicago-card-game/id1148343291]]
 * [[Sadpanda Reader|https://itunes.apple.com/us/app/sadpanda-reader/id1166320655?ls=1&mt=8]]: A niche indie-manga reader!
-* [[Chess Clock (by Erik Sandberg)|https://itunes.apple.com/us/app/chess-clock-by-erik-sandberg/id1447899935]]: A simple, stylish chess clock!
+
 
 
 ## More Software Created Using Kivy
