@@ -1,10 +1,6 @@
 ## What to use
 
-For Python 2: Check the section "Working SDK/NDK"; use Android SDK and NDK.
 
-For Python 3:
-- Method 1: you'll need to use Crystax NDK. However, on the latest version available, there is no way to get openssl and sqlite3 working. See https://github.com/kivy/python-for-android/pull/707 about it.
-- Method 2 (ongoing): the PR https://github.com/kivy/python-for-android/pull/1412 introduce pure python 3 recipe without crystax. It currently works using NDK 14b and SDK 20/API 24 installed and used.
 
 ## Android SDK
 
@@ -16,11 +12,6 @@ There is one rule to know: **never use latest SDK without newer NDK released**; 
 - SDK 25: No more "android" tool, "sdkmanager" is the only entrypoint now for installating SDK. Both python-for-android and buildozer will not work.
 - SDK 25.3.0: ant is removed. There is a branch "sdl2_gradle" that intent to have a bootstrap for sdl2 based on gradle.
 
-## Working SDK/NDK (KGS - Known Good Set)
+## Working SDK/NDK known good sets for different build targets
 
-- SDK 20 / NDK 9c
-- SDK 20 / NDK 13b
-- SDK 20 / CrystaX NDK 10.3.2
-- SDK 20 / API 24 / NDK 14b / Python 3.7 (with PR https://github.com/kivy/python-for-android/pull/1412)
-- SDK 20 / API 26 / NDK 15c / Python 3.7 (with PR https://github.com/kivy/python-for-android/pull/1412)
-- SDK 24 / API 28 / NDK 17c / Python 2.7 (with PR https://github.com/kivy/python-for-android/pull/1381)
+- SDK 24 or higher / API 26 or higher / NDK 17c: Recommended for all types of build
