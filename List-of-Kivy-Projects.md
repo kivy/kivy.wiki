@@ -3,7 +3,6 @@
 **[[The Gallery|http://kivy.org/#gallery]]**
 
 * [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
-* [[Yeco|https://www.youtube.com/watch?v=KxkxRKY2Z4M]] by [[Graham Comerford|http://www.multitouchmusic.com]]     (Youtube video is private)
 * [[Processcraft|https://www.youtube.com/watch?v=9rk9OQLSoJw]] by [[Showgen Ltd|http://showgen.com/]] (broken link)
 * [[TicTacTouch|https://www.youtube.com/watch?v=FhRXAD8-UkE]] by Dominique Burnand and Livio Conzett
 * [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
@@ -36,7 +35,6 @@
 ## Kivy Apps on Google Play
 * [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
 * [[Game of Thrones CORRAL|https://play.google.com/store/apps/details?id=com.gotcorral.android.gotcorral1]]: Game of Thrones info and trivia - with all related data points linked together 
-* [[2048|http://play.google.com/store/apps/details?id=com.meltingrocks.kivy2048]]: a python version of the game 2048
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
 * [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]: puzzle game
