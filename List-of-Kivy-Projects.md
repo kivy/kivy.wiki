@@ -49,6 +49,7 @@
 * [[Chess intuition|https://play.google.com/store/apps/details?id=com.logiqub.chessintuition]]
 * [[Collective Consciousness|https://play.google.com/store/apps/details?id=tap.first.cc]]:
 * [[Color Smash|https://play.google.com/store/apps/details?id=org.paarthri.colorsmash]]: A game of reflexes in which you need to tap green tiles while avoiding blue ones.
+* [[C-simple|https://play.google.com/store/apps/details?id=darosior.csimple]]: A Bitcoin Lightning Network wallet.
 * [[Dilemma|https://play.google.com/store/apps/details?id=tap.first.dilemma]]: This is an app to help you figure out what you really want out of any given situation, by having a clear overview of the problem
 * [[DIY Catch Phrase|https://play.google.com/store/apps/details?id=org.test.DIYCatchPhraseFree&hl=en]]
 * [[Don't Zapp The Fly|https://play.google.com/store/apps/details?id=org.greenbyte.dontzappthefly]]: Use the accelerometer to pass the incoming electric arcs ( tough game:) ).
