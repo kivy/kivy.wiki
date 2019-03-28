@@ -3,7 +3,6 @@
 * [Kivy Planet](http://kivy.org/planet/) - the official Kivy blog
 * [tshirtman's place](http://tshirtman.dev/) - Gabriel Pettier's (Kivy core dev) blog
 * [that doesn't make any sense](http://robertour.com/category/kivy/) - Kivy posts from Roberto Ulloa, author of ["Kivy: Interactive Applications in Python"](http://www.packtpub.com/kivy-interactive-applications-in-python/book)
-* [Niko Skrypnik's Blog](http://niko.in.ua/blog/) - A lot of good Kivy posts on various topics
 * [Alexander Taylor's Blog](http://inclem.net/) - Write-ups of Kivy crash course videos, probably other topics later.
 
 # Individual Blog Posts
