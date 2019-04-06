@@ -38,77 +38,28 @@
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
 * [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]: puzzle game
-* [[Artillerist|https://play.google.com/store/apps/details?id=org.rkibria.artillerist]] by Raihan Kibria
-* [[Asteroid K|https://play.google.com/store/apps/details?id=org.asteroidk]]: Asteroid remake game
-* [[BA Financial Calculator| https://play.google.com/store/apps/details?id=org.bacalfree.bacalfree]]
 * [[Barly - Find Beer You'll Love|https://play.google.com/store/apps/details?id=org.topbanana.barly]]
-* [[Battybird|https://play.google.com/store/apps/details?id=com.bmcd.battybird.www.battybird]]: A flappy bird clone that will frustrate you into ecstasy
-* [[Brainy Mathdoku|https://play.google.com/store/apps/details?id=com.hilgol.geniussquare]]: A fun puzzle game that is easy to learn but hard to master.
 * [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]]: An educational tool to help master basic mathematical skills.
 * [[Caterpillar Logic| https://play.google.com/store/apps/details?id=org.gromozeka1980.caterpillar_logic]]: Game of inductive reasoning similar to Zendo
-* [[Chess intuition|https://play.google.com/store/apps/details?id=com.logiqub.chessintuition]]
-* [[Collective Consciousness|https://play.google.com/store/apps/details?id=tap.first.cc]]:
-* [[Color Smash|https://play.google.com/store/apps/details?id=org.paarthri.colorsmash]]: A game of reflexes in which you need to tap green tiles while avoiding blue ones.
 * [[C-simple|https://play.google.com/store/apps/details?id=darosior.csimple]]: A Bitcoin Lightning Network wallet.
-* [[Dilemma|https://play.google.com/store/apps/details?id=tap.first.dilemma]]: This is an app to help you figure out what you really want out of any given situation, by having a clear overview of the problem
-* [[DIY Catch Phrase|https://play.google.com/store/apps/details?id=org.test.DIYCatchPhraseFree&hl=en]]
-* [[Don't Zapp The Fly|https://play.google.com/store/apps/details?id=org.greenbyte.dontzappthefly]]: Use the accelerometer to pass the incoming electric arcs ( tough game:) ).
-* [[Easy Budget|https://play.google.com/store/apps/details?id=org.test.spendingplan]]: A simple-to-use budgeting tool.
-* [[Exn Scientific Calculator|https://play.google.com/store/apps/details?id=com.motaj.exnscf]]
-* [[Exn Molecular Weight Calc|https://play.google.com/store/apps/details?id=com.motaj.mwcf]]
-* [[Fantasy Math Hammer|http://play.google.com/store/apps/details?id=clockwork.craig.fantasymathhammer]]: A warhammer mathhammer app, which works out the odds of which unit will win when fighting
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]: just another gem game
 * [[Gravity Ride|https://play.google.com/store/apps/details?id=org.test.spaceadv]]: Gather priceless space minerals, fight with gravity, exhibit your courage and strategic thinking 
-* [[Groundtruth|http://play.google.com/store/apps/details?id=net.ardoe.hakan.groundtruth]]: Tool for annotation of images with ground truth that can later be used for machine learning.
 * [[Guess The Quote|https://play.google.com/store/apps/details?id=com.madhattersoft.guessthequote]]: Smart and funny game for those who like quotes. The goal is to guess which of the offered options was in the quote originally.
-* [[Heart-a-Tap|https://play.google.com/store/apps/details?id=org.test.taptapheart]]: simple tapping game
-* [[HungryFrog Free|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_free&hl=en]] and [[HungryFrog Full|https://play.google.com/store/apps/details?id=com.yotagames.hungryfrog_full&hl=en]]: A simple fun frog game for young kids
 * [[Immersion Coffee Timer|https://play.google.com/store/apps/details?id=com.feralrooster.immersioncoffeetimer]]: A timer for immersion coffee systems like the Clever Drip
-* [[Kognitivo|https://play.google.com/store/apps/details?id=org.kognitivo.kognitivo]]: Kognitivo is a personal brain trainer in your pocket! 
-* [[Learn ABC| https://play.google.com/store/apps/details?id=org.ginbrookesfoundation.alphabet ]]: its a simple for parents to help young children learn the alphabet
 * [[Lebanese Payroll Calculator|https://play.google.com/store/apps/details?id=l.l.l.l]]
 * [[Match 3|https://play.google.com/store/apps/details?id=net.mechanicalcat.match3]]: match-3 gameplay distilled to its core
-* [[Mathsys|http://play.google.com/store/apps/details?id=org.thinktanks.mathsysalpha]]
-* [[Memo Robots|https://play.google.com/store/apps/details?id=com.revolunet.memorobots]]
 * [[MinusTimesMinus|https://play.google.com/store/apps/details?id=com.gmail.germanshepherdaresocute.minustimesminus]]: An educational math app (addition/multiplication of negative and positive numbers)
 * [[My 1st English By Listening|https://play.google.com/store/apps/details?id=org.tanbalabs.tanba.myfirstenglish]]: An introductory English program
 * [[MyPortfolio|https://play.google.com/store/apps/details?id=org.demaertelaere.myportfolio]]: MyPortfolio manages your financial portfolio of securities (stocks, funds, indexes, ...)
-* [[noGo|https://play.google.com/store/apps/details?id=net.inclem.nogo]]: Goban for game of [[Go|http://en.wikipedia.org/wiki/go_game]]
-* [[Norbert|http://play.google.com/store/apps/details?id=org.linuks.norbert]]
 * [[OSAVA|https://play.google.com/store/apps/details?id=org.nsit.osava]]: Operating System Algorithms Visualization App
-* [[Panorama|https://play.google.com/store/apps/details?id=net.lefresnoy.paranoma]]: Online french catalog of Fresnoy current exhibition (updated each year)
-* [[PILOT Design Hostel & Bar|https://play.google.com/store/apps/details?id=com.carvanetwork.pilothostel&hl=en]]: Hostel App by By Carva Network Sociedade Unipessoal Lda
-* [[Plane Spotter|https://play.google.com/store/apps/details?id=com.powertwenty.planespotter.planespotter]]: Enter the FAA registration number and see information about a plane
-* [[PinoyChat|https://play.google.com/store/apps/details?id=org.coresec.pinoychat]]: Mobile Chat rooms by Mark Anthony Pequeras
-* [[PlaneWaves|https://play.google.com/store/apps/details?id=net.inclem.planewaves]]: A plane wave superposition using shaders
-* [[Plus|https://play.google.com/store/apps/details?id=net.rbwdesign.plus]]: A clone of the "numbers" game. A Puzzle type game.
-* [[ProcessCraft|http://play.google.com/store/apps/details?id=com.showgen.processcraft]]
-* [[Project Motion Boston|https://play.google.com/store/apps/details?id=com.duanetrain.projectmotion]]
-* [[Pyco|https://play.google.com/store/apps/details?id=org.rkibria.pyco]] by Raihan Kibria
 * [[Pyonic interpreter|https://play.google.com/store/apps/details?id=net.inclem.pyonicinterpreter]] A Python interpreter GUI
-* [[Qpython|https://play.google.com/store/apps/details?id=org.qpython.qpy]]
-* [[Quizzn|https://play.google.com/store/apps/details?id=org.test.quizzn1_1]]: Android client for quizzn.com
-* [[Quizzn Lite|https://play.google.com/store/apps/details?id=com.quizzn.lite.quizzn1_demo]]: Android client for quizzn.com
-* [[Reversi|https://play.google.com/store/apps/details?id=org.reversi]]: Reversi Othello game
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 * [[Rocket Kite|https://play.google.com/store/apps/details?id=rocketkite.rocketkite]]: Fly your rocket kite among the planets in this colorful space simulator (pure kivy, [[github|https://github.com/oOo0oOo/RocketKite]]). 
-* [[Roots|https://play.google.com/store/apps/details?id=fr.univlille3.roots]]: Re-discover hidden content of old book under glass (Exhibition application using image recognition/moodstocks). 
-* [[RuinRaier|https://play.google.com/store/apps/details?id=org.rkibria.ruinraider]] by Raihan Kibria
 * [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]]: Text to speech app
-* [[Self-Employment Tax Estimator|https://play.google.com/store/apps/details?id=com.sashamortimer.selfemploymenttaxestimator]]: Simple tax estimator for the self-employed
-* [[SigmaWeb+|https://play.google.com/store/apps/details?id=org.drpexe.sigmawebplus]]
-* [[Sign Maker|https://play.google.com/store/apps/details?id=org.mercury.signmaker]]
 * [[SlideWords|https://play.google.com/store/apps/details?id=org.picty.slidewords&hl=en]]: A challenging word search puzzle game.
 * [[Smite Damage Calculator|https://play.google.com/store/apps/details?id=org.helio.cikh]]: A calculator for a MOBA game.
-* [[South African Lotto Checker|https://play.google.com/store/apps/details?id=xuton.lottoChecker&hl=en]]: A Lotto Checker for South African Lotto players
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
-* [[SpaceSheep Enterprises LLC: Number Lane|https://play.google.com/store/apps/details?id=spacesheepllc.lines]]:  game that aims at enhancing the visual perception and processing of simple arithmetic concepts
-* [[SpiderBurner Free|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_free&hl=en]] and [[SpiderBurner Full|https://play.google.com/store/apps/details?id=com.yotagames.spiderburner_full&hl=en]]: A delightful game where you chase after spiders and zap them with your torch or stomp them.
-* [[Sudoku|https://play.google.com/store/apps/details?id=com.giramostudio.sudoku]]
-* [[Tap the Highest-Free|https://play.google.com/store/apps/details?id=com.goonjsoftwares.tapthehighestfree]]: a 4 x 4 grid board game where 4 numbers appear at a time. You need to Tap the Highest.
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
-* [[Trails|https://play.google.com/store/apps/details?id=org.codelexis.svcs.socialeapp]]: A productivity app that creates memories for you as you journey through life, and links you up with people you share personalities with on the network.
-* [[Web SQL-i|https://play.google.com/store/apps/details?id=websqli.technhack.in.web_sqli]]:SQL Injection Vulnerability Detection in Websites - by Nisarg Jani
 * [[Chicago Card Game|https://play.google.com/store/apps/details?id=net.roadtrip2001.kivychicago]]
 
 ## Kivy Apps in the Apple App Store
