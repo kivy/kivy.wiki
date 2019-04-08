@@ -1,5 +1,6 @@
 ## Kivy Video Tutorials
 
+* [iOS app with kivy (friendly fitness)](https://www.youtube.com/watch?v=xoA8aiGrkbw&list=PLy5hjmUzdc0lo7EJM0UDMMN35nWqb3_Ei)
 * [Making a Mobile Game App - Mancala (24 episode series, from planning to coding to distribution)](https://www.youtube.com/playlist?list=PL6RpFCvmb5SEW1VVM9j3e0R7G5akKGu19) by _needless process_, 2017
 * [tutorial](http://www.youtube.com/watch?v=fc1GZXRWy_A) by Zogg at PyCon Lithuania
 * [tutorial](http://urtalk.kpoint.com/kapsule/gcc-5ad9712e-5337-405c-9fb3-e5ff63a3ccd4) by Jorge at PyCon India
