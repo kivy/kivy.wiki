@@ -68,6 +68,8 @@
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[Barly - Find Beer You'll Love|https://itunes.apple.com/us/app/id1090690066]]
 * [[Chess Clock (by Erik Sandberg)|https://itunes.apple.com/us/app/chess-clock-by-erik-sandberg/id1447899935]]: A simple, stylish chess clock (available in U.S. App Store)!
+* [[Friendly Fitness|https://itunes.apple.com/us/app/friendly-fitness/id1455054506]]
+
 * [[ColorfulSum|https://itunes.apple.com/jp/app/id1121897519]]
 * [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
@@ -108,6 +110,7 @@
 * [[Touch Continuum by Stocyr|http://www.youtube.com/watch?v=0eBt0mtcZBo]]
 * [[Kivy OpenGL console controlling MBED via MQTT|http://www.youtube.com/watch?v=vTvf1cEf_TE&hd=1]]
 * [[Alexander Taylor's Kivy Crash Courses|http://www.youtube.com/user/kivycrashcourse/videos]]
+* [[Erik Sandberg's complete iOS development series|https://www.youtube.com/watch?v=xoA8aiGrkbw&list=PLy5hjmUzdc0lo7EJM0UDMMN35nWqb3_Ei]]
 * [[Kivy tutorials by Brian McDermott(work in progress)|https://www.youtube.com/playlist?list=PLsmvQrVhKi6KeqrhqHZIaDiRqazt5_aia]]
 * [[Kivy powering a robot|https://www.youtube.com/watch?v=d_4yvNPyZpg]]
 * [[Using Kivy with the official Raspberry Pi Touch Display|https://github.com/mrichardson23/rpi-kivy-screen]]
