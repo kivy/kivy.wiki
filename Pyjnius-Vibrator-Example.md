@@ -12,7 +12,7 @@ Python code for triggering a vibration on Android.
 from jnius import autoclass
 
 def do_vibrate(self, pattern):
-    PythonActivity = autoclass('org.renpy.android.PythonActivity')
+    PythonActivity = autoclass('org.kivy.android.PythonActivity')
     Context = autoclass('android.content.Context')
     activity = PythonActivity.mActivity
     vibrator = activity.getSystemService(Context.VIBRATOR_SERVICE)
