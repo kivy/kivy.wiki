@@ -6,11 +6,16 @@ Kivy is a full featured framework for creating novel and performant user
 interfaces, such as multitouch applications, released under the MIT license.
 The framework works on Windows, macOS, Linux, Android, iOS and Raspberry Pi.
 
-This is the last release to support Python 2.7.
+* This is the last release to support Python 2.7.
+* This is the first release with kivy wheels for linux (3.5+, windows and osx already have them).
 
 Downloads and installation instructions are available on the Kivy website::
 
     https://kivy.org
+
+Installation notes:
+
+* Linux wheels are not compiled with gstreamer support. If needed, either compile it yourself, use the PPA, or use ffpyplayer.
 
 Highlights
 ==========
