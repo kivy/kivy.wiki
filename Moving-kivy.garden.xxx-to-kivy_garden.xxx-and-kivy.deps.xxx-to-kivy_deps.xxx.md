@@ -35,8 +35,8 @@ Also, installing dependencies directly under kivy is not a great choice from an 
 
 Instead, like `kivy_garden`, I am proposing that we add support for the `kivy_deps` name spaces with packages such as `kivy_deps.sdl2`. These packages would be installed in `kivy_deps/xxx`, outside the kivy hierarchy. Here's the [PR](https://github.com/kivy/kivy/pull/6324) for this proposal.
 
-Complications
----------------
+Migration process
+-------------------
 
 pip does not distinguish between packages named `kivy.deps.xxx` and `kivy_deps.xxx` because to pip, both are converted to `kivy-deps-xxx`. What this means is that pip and pypi consider `kivy.deps.xxx` and `kivy_deps.xxx` as the same project and if you upload them they are stored in the same project on pypi. Similarly, no matter which you request with `pip install ...` pip will choose the one with the latest version specifier whether it is `kivy.deps.xxx` or `kivy_deps.xxx`. This is one of the reasons why we should move away from the `kivy/deps/xxx` hierarchy as that leads to more conflicts.
 
