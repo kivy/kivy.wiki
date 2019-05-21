@@ -42,7 +42,7 @@ pip does not distinguish between packages named `kivy.deps.xxx` and `kivy_deps.x
 
 Even though pip does not differentiate between `kivy.deps.xxx` and `kivy_deps.xxx`, they still are installed to the proper locations (`kivy.deps.xxx` to `kivy/deps/xxx` and `kivy_deps.xxx` to `kivy_deps/xxx`). 
 
-So I propose that we make all the `kivy_deps.xxx` packages such that their version is newer than the `kivy.deps.xxx` packages and that we deprecate the `kivy.deps.xxx` packages such that their version will not increase. This is easily done. What this is means is as follows:
+So I propose that we release all the `kivy_deps.xxx` packages such that their version is newer than the `kivy.deps.xxx` packages and that we deprecate the `kivy.deps.xxx` packages so that their version will not increase. This is easily done. What this is means is as follows:
 * If you are on release 1.11.0 (assuming this is merged before that release) or kivy master, you should just install packages with `kivy_deps.xxx`, this will install them to `kivy_deps/xxx` and everything will work.
 * If you are on a older kivy and don't plan to upgrade, you should pin all your `kivy.deps.xxx` to specific versions that were released at the time of your kivy release. This will prevent the newer `kivy_deps.xxx` from being installed. You will need to do this anyway because the latest gstreamer may cause issues for older kivy version before 1.11.0. And we should get our users in the habit of pinning their versions anyway.
 * If you are migrating to 1.11.0, you should uninstall all your deps with pip, or make sure they are upgraded with pip (`pip install --upgrade kivy_deps...`) when updating to 1.110 or newer. This will give you the `kivy_deps/xxx` versions.
