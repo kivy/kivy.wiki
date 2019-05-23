@@ -33,6 +33,7 @@
 * Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
 
 ## Kivy Apps on Google Play
+* [[CoinTex|https://play.google.com/store/apps/details?id=coin.tex.cointexreactfast&hl=en]]: CoinTex is a multi-level adventure game with the mission of collecting all coins which are randomly distributed.
 * [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
 * [[Game of Thrones CORRAL|https://play.google.com/store/apps/details?id=com.gotcorral.android.gotcorral1]]: Game of Thrones info and trivia - with all related data points linked together 
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
