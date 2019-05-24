@@ -24,11 +24,11 @@ Highlights
     - [#6312]: From 2.0.15, sdl uses the alpha of color.
     - [#6257]: Give the user the opportunity to initialize widget before/after applying kv rules
     - [#6248]: Add manylinux2010 support
-    - [#6192]: Config: map KCFG\_ environ variables to Config
-    - [#6186]: Supports live resizing \(sdl2 only\)
+    - [#6192]: Config: map KCFG_ environ variables to Config
+    - [#6186]: Supports live resizing (sdl2 only)
     - [#6169]: Improve compilation and move test suite to pytest
     - [#6119]: Add support for opencv 4
-    - [#6095]: Move android data\_dir to write-able location. references #4777
+    - [#6095]: Move android data_dir to write-able location. references #4777
     - [#5990]: Fix unittest error when using pytest
     - [#5968]: Remove the Listview in favor of RecycleView
     - [#5947]: Replace IRC with discord everywhere
@@ -62,7 +62,7 @@ Base
     Network
 
     - [#6256]: Set cookie header workaround
-    - [#6083]: Added the ability to stop \(kill\) the UrlRequest thread
+    - [#6083]: Added the ability to stop (kill) the UrlRequest thread
     - [#5964]: Allow setting url agent for async image and urlrequest
 
     Properties
@@ -82,7 +82,7 @@ Base
 
     Utils
 
-    - [#6175]: kivy.utils.rgba function bug fix for python 3 \(used to crash\)
+    - [#6175]: kivy.utils.rgba function bug fix for python 3 (used to crash)
 
 CI
 --
@@ -106,12 +106,12 @@ Core
 
     - [#6168]: fix broken update to avfoundation
     - [#6156]: Adding fixes to support ios camera
-    - [#6051]: Update camera\_android.py; fixes camera for Python 3
+    - [#6051]: Update camera_android.py; fixes camera for Python 3
     - [#6033]: adding division future import to prevent further fps bugs
     - [#6032]: ensure floating point math when calculating fps
     - [#6027]: Fix 5146
     - [#5940]: Set android camera to autofocus
-    - [#5922]: Updated camera\_opencv.py to use reshape\(-1\) instead of tostring\(\)
+    - [#5922]: Updated camera_opencv.py to use reshape(-1) instead of tostring()
 
     Clipboard
 
@@ -121,7 +121,7 @@ Core
 
     - [#6194]: imageio: fix jpg/png saving
     - [#6193]: Image: don't force iteration if we reuse the cache
-    - [#6142]: Fixes SDL2 image loading \(jpg\)
+    - [#6142]: Fixes SDL2 image loading (jpg)
     - [#6122]: Allow saving a core Image into BytesIO
     - [#5822]: AsyncImage test fix for Windows py2.7
 
@@ -137,7 +137,7 @@ Core
     Video
 
     - [#6270]: Suggest how to fix unable to create playbin error.
-    - [#6246]: Disabled set\_volume\(\) in core.video.ffpyplayer play\(\) function. Fix for #6210
+    - [#6246]: Disabled set_volume() in core.video.ffpyplayer play() function. Fix for #6210
     - [#5959]: Issue 5945
 
     Window
@@ -155,7 +155,7 @@ Doc
 
     - [#6316]: Update doc of AliasProperty
     - [#6296]: Remove duplicate installation instructions.
-    - [#6282]: example for adding, `background\_color` to Label
+    - [#6282]: example for adding, `background_color` to Label
     - [#6217]: add a few kv examples to widget docs
     - [#6215]: Added pillow as a required python library
     - [#6214]: Grammar tweaks
@@ -174,7 +174,7 @@ Doc
     - [#6047]: fix misspelling in docs
     - [#6031]: rewriting of installation instructions
     - [#6023]: Fix docstring example for Vector.rotate
-    - [#6016]: : Add doc for transform\_point
+    - [#6016]: : Add doc for transform_point
     - [#5971]: fix doc generation
     - [#5953]: FAQ about the "Unable to get Window: abort"
     - [#5943]: Fixed bounce
@@ -185,14 +185,14 @@ Doc
     - [#5908]: : corrected typo in docs
     - [#5903]: Correct iOS docs, add ref links
     - [#5900]: : fix typo in window docs
-    - [#5896]: add missing versionadded to pagelayout's anim\_kwargs
+    - [#5896]: add missing versionadded to pagelayout's anim_kwargs
     - [#5895]: add an example for using UrlRequest
     - [#5887]: : Grammar tweaks to test docs
     - [#5879]: add instructions for Fedora dependencies
     - [#5869]: python basics
     - [#5858]: Fixed PEP8 in Pong examples
     - [#5850]: : Update for Python 3.7
-    - [#5848]: Document the `data` parameter for add\_json\_panel\(\)
+    - [#5848]: Document the `data` parameter for add_json_panel()
     - [#5846]: Maintain separate docs for different releases
     - [#5840]: : Remove py34 substitutions in nightly lists
     - [#5839]: Docs: Fix Windows nightly wheel links
@@ -204,20 +204,20 @@ Graphics
 --------
 
     - [#6269]: Add ability to specify dash offsets for Line
-    - [#6267]: actually return value of wrapped gil\_dbgGetAttribLocation
+    - [#6267]: actually return value of wrapped gil_dbgGetAttribLocation
     - [#6247]: Fixes broken lines vertices
     - [#6232]: Respect the alpha value when setting rgb.
-    - [#6112]: declare `\_filename` in svg.pxd
+    - [#6112]: declare `_filename` in svg.pxd
     - [#6026]: Support building against mesa video core drivers.
     - [#6003]: : fix invalid offset calculation if attribute is optimized out
     - [#6000]: : Prevent enabling vertex attribute that are not in the shader
-    - [#5999]: : Fixes KIVY\_GL\_DEBUG=1
-    - [#5980]: Issue #5956: Fix casts in texture.blit\_buffer for ushort and uint types.
+    - [#5999]: : Fixes KIVY_GL_DEBUG=1
+    - [#5980]: Issue #5956: Fix casts in texture.blit_buffer for ushort and uint types.
     - [#5969]: Fix version number and supports ARGB/BGRA
     - [#5957]: Fix matrix transformation for orthographic projection
     - [#5952]: Change order of CGL backend to prefer dynamic GL symbol loading
     - [#5907]: Better #4752 fix
-    - [#6145]: img\_tools.pxi: Support pitch alignment in bgr-\>rgb conversion
+    - [#6145]: img_tools.pxi: Support pitch alignment in bgr->rgb conversion
 
 Highlight
 ---------
@@ -229,7 +229,7 @@ Input
 
     - [#6286]: Add caps and numlock to the modifiers
     - [#6281]: SetWindowLongPtrW ctypes prototype bug
-    - [#6264]: Fix the ctrl bug in hidinput \(Issue #4007\)
+    - [#6264]: Fix the ctrl bug in hidinput (Issue #4007)
     - [#6153]: MTDMotionEventProvider, set thread name
     - [#6152]: HIDInputMotionEventProvider, set thread name
     - [#6012]: Fix HIDMotionEvent log formatting
@@ -280,8 +280,8 @@ Packaging
     - [#6130]: Removed python version specification from buildozer install
     - [#6128]: Fix reading description #6127
     - [#6054]: Add new "canonical" path for binary Mali driver
-    - [#6046]: Added Arch Linux \(ARM\)
-    - [#6008]: Allow to override build date with SOURCE\_DATE\_EPOCH
+    - [#6046]: Added Arch Linux (ARM)
+    - [#6008]: Allow to override build date with SOURCE_DATE_EPOCH
     - [#5998]: Change check for Cython to attempt fallback to setuptools on supporte…
     - [#5966]: Update with Cython 0.28.5
     - [#5866]: Add support for cross-compiling for the raspberry pi
@@ -300,15 +300,15 @@ Widgets
 
     Carousel
 
-    - [#5975]: fix missing touchModeChange renaming to touch\_mode\_change
+    - [#5975]: fix missing touchModeChange renaming to touch_mode_change
     - [#5958]: Fix 5783 carousel looping
-    - [#5837]: carousel - update add\_widget with 'canvas' parameter
+    - [#5837]: carousel - update add_widget with 'canvas' parameter
 
     Checkbox
 
     - [#6317]: Fix checkbox state issues.
     - [#6287]: Fix CheckBox Python2 compatibility.
-    - [#6273]: Fix "Object no attribute active" \(Bug introduced via PR #4898\)
+    - [#6273]: Fix "Object no attribute active" (Bug introduced via PR #4898)
 
     Colorpicker
 
@@ -316,16 +316,16 @@ Widgets
 
     Filechooser
 
-    - [#6050]: correction of a malfunctioning with ..\ in Windows platforms \(function \_generate\_file\_entries\)
+    - [#6050]: correction of a malfunctioning with ..\ in Windows platforms (function _generate_file_entries)
     - [#6044]: Limited FileChooserProgress text size to widget size
 
     Modalview
 
-    - [#5781]: Add 'on\_pre\_open' and 'on\_pre\_dismiss' events to ModalView
+    - [#5781]: Add 'on_pre_open' and 'on_pre_dismiss' events to ModalView
 
     Pagelayout
 
-    - [#5868]: anim\_kwargs in PageLayout
+    - [#5868]: anim_kwargs in PageLayout
 
     Recycleview
 
@@ -333,7 +333,7 @@ Widgets
 
     Scatter
 
-    - [#5983]: Issue #5773: Ensure to dispatch on\_transform\_with\_touch event when the angle change
+    - [#5983]: Issue #5773: Ensure to dispatch on_transform_with_touch event when the angle change
 
     Screen
 
@@ -344,17 +344,17 @@ Widgets
     - [#6294]: [ScrollView] Touch is in wrong coordinates
     - [#6255]: Fix " object has no attribute 'startswith' "
     - [#6252]: Attempt to fix nested scrollviews
-    - [#6020]: Add smooth\_scroll\_end
+    - [#6020]: Add smooth_scroll_end
 
     Tabbedpanel
 
-    - [#6291]: Fix bug in TabbedPanel.remove\_widget method
+    - [#6291]: Fix bug in TabbedPanel.remove_widget method
 
     Textinput
 
     - [#6309]: Fix TextInput shortcuts
     - [#6249]: Fix issues #6226 and #6227 in multiline-enabled TextInput
-    - [#6120]: Corrected textinput key input detection to only use on\_textinput
+    - [#6120]: Corrected textinput key input detection to only use on_textinput
     - [#6113]: Made textinput ignore space keydown/keyup for space input
 
     Treeview
@@ -365,6 +365,8 @@ Widgets
 
     - [#5972]: fix widget tests for python2
     - [#5954]: Scale export to png
+
+
 
 
 Branching
