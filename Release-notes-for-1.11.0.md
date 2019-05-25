@@ -39,6 +39,12 @@ Deprecated
 
     - [#6313]: Add deprecation warnings and deprecate pygame
 
+Breaking changes
+================
+
+    - [#5340]: 
+        Removed DropDown.dismiss in on_touch_down so it is only dismissed in on_touch_up
+
 Base
 ----
 
