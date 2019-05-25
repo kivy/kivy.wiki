@@ -6,8 +6,8 @@ Kivy is a full featured framework for creating novel and performant user
 interfaces, such as multitouch applications, released under the MIT license.
 The framework works on Windows, macOS, Linux, Android, iOS and Raspberry Pi.
 
-* This is the last release to support Python 2.7. The next release will only support python 3.5+
-* This is the first release with kivy wheels for linux (3.5+, windows and osx already have them).
+* This is the last release to support Python 2.7. The next release will only support Python 3.5+.
+* This is also the first release with Kivy wheels for Linux (3.5+ only, Windows and macOS already have wheels).
 
 Downloads and installation instructions are available on the Kivy website::
 
@@ -16,22 +16,37 @@ Downloads and installation instructions are available on the Kivy website::
 Installation notes
 ===================
 
-* Linux wheels are not compiled with gstreamer support. If needed, either compile it yourself, use the PPA, or use ffpyplayer.
-    - [#6248]: Add manylinux2010 support
+Windows
+-------
+
+
+    - [#6312]: From 2.0.15, sdl uses the alpha of color.
+
+Linux and macOS
+---------------
+
+The new Linux wheels (#6248) can be installed with just `pip install kivy`, however, just like on macOS it comes without the Gstreamer dependencies so it has no video support. For video support, please install ffpyplayer, or install  kivy using an alternative method.
     - [#6324]: Add support for kivy_deps namespace for kivy's dependencies
 
 Highlights
 ==========
 
+Support
+-------
+
 [#5947]: We have moved from IRC to Discord. However, there's matrix integration if you
 are unable to use Discord. See https://kivy.org/doc/master/contact.html#discord.
 
-    - [#6312]: From 2.0.15, sdl uses the alpha of color.
+Configuration
+-------------
+
+KV lang
+-------
+
     - [#6257]: Give the user the opportunity to initialize widget before/after applying kv rules
     - [#6192]: Config: map KCFG_ environ variables to Config
     - [#6186]: Supports live resizing (sdl2 only)
     - [#6095]: Move android data_dir to write-able location. references #4777
-    - 
     - [#5856]: Update AliasProperty to cache value only if "cache" argument is set to True
 
 Deprecated
@@ -49,6 +64,9 @@ Breaking changes
     - [#5340]: Removed DropDown.dismiss in on_touch_down so it is only dismissed in on_touch_up.
     - [#5990, #6169]: We now use pytest to run our tests rather than nose.
     - [#5968]: Listview and all its associated modules has finally be removed in favor of RecycleView.
+
+Changelog
+=========
 
 Base
 ----
