@@ -37,13 +37,19 @@ Highlights
 Deprecated
 ==========
 
-    - [#6313]: Add deprecation warnings and deprecate pygame
+    - [#6313]: 
+      Pygame has been deprecated. We urge users who have been using pygame to try SDL2 and
+      our other providers. If there's a reason why pygame is used instead of SDL2 please let
+      us know so we can fix them.
+
+      Deprecation warnings have also been added to everything that has been deprecated in the
+      past.
 
 Breaking changes
 ================
 
     - [#5340]: 
-        Removed DropDown.dismiss in on_touch_down so it is only dismissed in on_touch_up
+      Removed DropDown.dismiss in on_touch_down so it is only dismissed in on_touch_up
 
 Base
 ----
