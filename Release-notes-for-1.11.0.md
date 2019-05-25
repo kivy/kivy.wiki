@@ -18,29 +18,30 @@ Installation notes
 
 * Linux wheels are not compiled with gstreamer support. If needed, either compile it yourself, use the PPA, or use ffpyplayer.
     - [#6248]: Add manylinux2010 support
+    - [#6324]: Add support for kivy_deps namespace for kivy's dependencies
 
 Highlights
 ==========
 
-    - [#6324]: Add support for kivy_deps namespace for kivy's dependencies
+[#5947]: We have moved from IRC to Discord. However, there's matrix integration if you
+are unable to use Discord. See https://kivy.org/doc/master/contact.html#discord.
+
     - [#6312]: From 2.0.15, sdl uses the alpha of color.
     - [#6257]: Give the user the opportunity to initialize widget before/after applying kv rules
     - [#6192]: Config: map KCFG_ environ variables to Config
     - [#6186]: Supports live resizing (sdl2 only)
     - [#6095]: Move android data_dir to write-able location. references #4777
-    - [#5947]: Replace IRC with discord everywhere
+    - 
     - [#5856]: Update AliasProperty to cache value only if "cache" argument is set to True
 
 Deprecated
 ==========
 
-    - [#6313]: 
-      Pygame has been deprecated. We urge users who have been using pygame to try SDL2 and
-      our other providers. If there's a reason why pygame is used instead of SDL2 please let
-      us know so we can fix them.
+[#6313]: Pygame has been deprecated. We urge users who have been using pygame to try SDL2 and
+our other providers. If there are any reasons why Pygame is used instead of SDL2 please let
+us know so we can fix them.
 
-      Deprecation warnings have also been added to everything that has been deprecated in the
-      past.
+Deprecation warnings have also been added to everything that has been deprecated in the past.
 
 Breaking changes
 ================
