@@ -6,16 +6,18 @@ Kivy is a full featured framework for creating novel and performant user
 interfaces, such as multitouch applications, released under the MIT license.
 The framework works on Windows, macOS, Linux, Android, iOS and Raspberry Pi.
 
-* This is the last release to support Python 2.7.
+* This is the last release to support Python 2.7. The next release will only support python 3.5+
 * This is the first release with kivy wheels for linux (3.5+, windows and osx already have them).
 
 Downloads and installation instructions are available on the Kivy website::
 
     https://kivy.org
 
-Installation notes:
+Installation notes
+===================
 
 * Linux wheels are not compiled with gstreamer support. If needed, either compile it yourself, use the PPA, or use ffpyplayer.
+    - [#6248]: Add manylinux2010 support
 
 Highlights
 ==========
@@ -23,14 +25,9 @@ Highlights
     - [#6324]: Add support for kivy_deps namespace for kivy's dependencies
     - [#6312]: From 2.0.15, sdl uses the alpha of color.
     - [#6257]: Give the user the opportunity to initialize widget before/after applying kv rules
-    - [#6248]: Add manylinux2010 support
     - [#6192]: Config: map KCFG_ environ variables to Config
     - [#6186]: Supports live resizing (sdl2 only)
-    - [#6169]: Improve compilation and move test suite to pytest
-    - [#6119]: Add support for opencv 4
     - [#6095]: Move android data_dir to write-able location. references #4777
-    - [#5990]: Fix unittest error when using pytest
-    - [#5968]: Remove the Listview in favor of RecycleView
     - [#5947]: Replace IRC with discord everywhere
     - [#5856]: Update AliasProperty to cache value only if "cache" argument is set to True
 
@@ -48,8 +45,9 @@ Deprecated
 Breaking changes
 ================
 
-    - [#5340]: 
-      Removed DropDown.dismiss in on_touch_down so it is only dismissed in on_touch_up
+    - [#5340]: Removed DropDown.dismiss in on_touch_down so it is only dismissed in on_touch_up.
+    - [#5990, #6169]: We now use pytest to run our tests rather than nose.
+    - [#5968]: Listview and all its associated modules has finally be removed in favor of RecycleView.
 
 Base
 ----
@@ -118,6 +116,7 @@ Core
 
     - [#6168]: fix broken update to avfoundation
     - [#6156]: Adding fixes to support ios camera
+    - [#6119]: Add support for opencv 4
     - [#6051]: Update camera_android.py; fixes camera for Python 3
     - [#6033]: adding division future import to prevent further fps bugs
     - [#6032]: ensure floating point math when calculating fps
