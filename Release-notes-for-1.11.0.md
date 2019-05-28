@@ -52,6 +52,11 @@ KV lang
 
   Similarly, a new `apply_class_lang_rules` method was added to `Widget` that is called in order to apply the KV rules of that widget class. Inheriting and overwriting that method will give you the oppertunity to execute code before any KV rules are applied.
 
+Garden
+------
+
+New method
+
 Other
 -----
 
@@ -84,6 +89,10 @@ Cache
 
 - [#5995]: : use Logger.trace to prevent the purge flooding terminal in debug
 - [#5988]: Removed cache print statements
+
+Config
+
+- [#6333]: Properly chceck that KIVY_NO_ENV_CONFIG is not set to zero.
 
 Inspector
 
@@ -193,6 +202,7 @@ Window
 Doc
 ---
 
+- [#6334]: Add docs for linux wheels
 - [#6316]: Update doc of AliasProperty
 - [#6296]: Remove duplicate installation instructions.
 - [#6282]: example for adding, `background_color` to Label
