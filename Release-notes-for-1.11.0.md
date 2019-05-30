@@ -8,10 +8,16 @@ The framework works on Windows, macOS, Linux, Android, iOS and Raspberry Pi.
 
 * This is the last release to support Python 2.7. The next release will only support Python 3.5+.
 * This is also the first release with Kivy wheels for Linux (3.5+ only, Windows and macOS already have wheels).
+* Windows dependencies are now under the `kivy_deps.xxx` namespace external to Kivy, rather than `kivy.deps.xxx` under Kivy. Whether you're upgrading Kivy, please **pin** the dependency versions when installing because Kivy binary dependencies are not generally backward compatible [#6312].
+* The `kivy.garden.flower` namespace is similarly being transitioned to the `kivy_garden.flower` namespace.
 
-Downloads and installation instructions are available on the Kivy website::
+See below for more details.
+
+Downloads and installation instructions are available on the Kivy website:
 
     https://kivy.org
+
+To see the release notes properly formatted, see https://github.com/kivy/kivy/wiki/Release-notes-for-1.11.0.
 
 Installation notes
 ===================
@@ -19,14 +25,15 @@ Installation notes
 Windows
 -------
 
-
-- [#6312]: From 2.0.15, sdl uses the alpha of color.
-- [#6324]: Add support for kivy_deps namespace for kivy's dependencies
+- [#6324]: We are transitioning the kivy Windows dependencies from the `kivy.deps.xxx` namespace stored under `kivy/deps/xxx` to the `kivy_deps.xxx` namespace stored under `kivy_deps/xxx`. Pip is sometimes not able to distinguish between these two formats, so follow the instructions below.
+  - If you're **not upgrading** Kivy, please make sure to pin your `kivy.deps.xxx==x.y.z` dependencies to the versions that was on pypi when your Kivy was released so that you don't get newer incompatible dependencies.
+  - If you're **upgrading** Kivy, manually uninstall all the `kivy.deps.xxx` dependencies because pip will not uninstall them when you're upgrading. Then re-install the `kivy_deps.xxx` dependencies as instructed on the Kivy website.
+  - If you're installing the **first time**, simply follow the instructions on Kivy's website.
 
 Linux and macOS
 ---------------
 
-The new Linux wheels (#6248) can be installed with just `pip install kivy`, however, just like on macOS it comes without the Gstreamer dependencies so it has no video support. For video support, please install ffpyplayer and set `KIVY_VIDEO=ffpyplayer` in the environment, or install  kivy using an alternative method.
+The new Linux wheels (#6248) can be installed with just `pip install kivy`, however, just like on macOS it comes without the Gstreamer dependencies so it has no video and minor audio support. For video/audio support, please install ffpyplayer and set `KIVY_VIDEO=ffpyplayer` in the environment, or install kivy using an alternative method that provides these dependencies.
 
 Highlights
 ==========
@@ -38,8 +45,6 @@ Support
 
 Configuration
 -------------
-
-- [#6095]: Changed the Android version to use `App.user_data_dir` for the configuration and added a missing dot to the config file name.
 
 - [#6192]: Support for environmental variables that control the config in the form of `KCFG_SECTION_KEY` has been added. E.g. setting `KCFG_KIVY_LOG_LEVEL=warning` in the environment is the same as calling `Config.set("kivy", "log_level", "warning")` or setting the `log_level` in the `kivy` section of the config to `warning`. Note that underscores are not allowed in the section names.
 
@@ -55,7 +60,11 @@ KV lang
 Garden
 ------
 
-New method
+We are transitioning the Kivy garden flowers from the `kivy.garden.flower` namespace stored under `kivy/garden/flower` or `~/.kivy/garden` to the normal python package format `kivy_garden.flower` namespace stored under `kivy_garden/flower`. With the new configuration, garden flowers will be `pip` installable, support cython flowers, and not require the custom garden tool.
+
+We're hoping to transition all flowers to the new format, however, for now many flowers still require installation by the garden tool.
+
+For users, see https://kivy-garden.github.io/index.html#generalusageguidelines. For developers, see https://kivy-garden.github.io/index.html#developmentguidelines for how to start a new flower, and https://kivy-garden.github.io/index.html#guideformigratingflowersfromlegacystructure for how to migrate existing flowers to the new format.
 
 Other
 -----
@@ -75,9 +84,11 @@ us know so we can fix them.
 Breaking changes
 ================
 
+- [#6095]: Changed the Android version to use `App.user_data_dir` for the configuration and added a missing dot to the config file name.
 - [#5340]: Removed DropDown.dismiss in on_touch_down so it is only dismissed in on_touch_up.
 - [#5990, #6169]: We now use pytest to run our tests rather than nose.
 - [#5968]: Listview and all its associated modules has finally be removed in favor of RecycleView.
+
 
 Changelog
 =========
