@@ -213,6 +213,7 @@ Window
 Doc
 ---
 
+- [#6343]: Fix docs for the release
 - [#6334]: Add docs for linux wheels
 - [#6316]: Update doc of AliasProperty
 - [#6296]: Remove duplicate installation instructions.
