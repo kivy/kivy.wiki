@@ -137,6 +137,7 @@ Storage
 
 Tools
 
+- [#6330]: Create changelog_parser.py
 - [#5797]: fix syntax table for emacs kivy-mode
 
 Utils
@@ -331,6 +332,7 @@ Other
 Packaging
 ---------
 
+- [#6341]: Bump cython max version.
 - [#6329]: Add Pyinstaller tests
 - [#6310]: Only delete files in kivy, properly detect git.
 - [#6306]: Fixes for PPA and CI
@@ -399,6 +401,9 @@ Scatter
 
 Screen
 
+- [#6347]: add tests for #6338
+- [#6346]: Make switch_to accept already added screens.
+- [#6344]: Revert "[widgets/screen]Fix #3143"
 - [#6279]: Fix #3143
 
 Scrollview
