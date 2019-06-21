@@ -65,6 +65,7 @@
 
 ## Kivy Apps in the Apple App Store
 
+* [[100 Days of Fitness|https://apps.apple.com/us/app/100-days-of-fitness/id1468049372]]
 * [[2048|https://itunes.apple.com/us/app/2048-with-kivy/id841404915]]
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[Barly - Find Beer You'll Love|https://itunes.apple.com/us/app/id1090690066]]
