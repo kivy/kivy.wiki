@@ -21,7 +21,10 @@ class SettingButtons(SettingItem):
 
     def __init__(self, **kwargs):
         self.register_event_type('on_release')
-        super(SettingItem, self).__init__(**kwargs)
+        # For Python3 compatibility we need to drop the buttons keyword when calling super.
+        kw = kwargs.copy()
+        kw.pop('buttons', None)
+        super(SettingItem, self).__init__(**kw)
         for aButton in kwargs["buttons"]:
             oButton=Button(text=aButton['title'], font_size= '15sp')
             oButton.ID=aButton['id']
