@@ -62,6 +62,7 @@
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
 * [[Chicago Card Game|https://play.google.com/store/apps/details?id=net.roadtrip2001.kivychicago]]
+* [[ExTrac: expense tracker|https://play.google.com/store/apps/details?id=org.abhawsingka.extrac]]
 
 ## Kivy Apps in the Apple App Store
 
