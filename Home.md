@@ -26,7 +26,7 @@ You have just landed at the Kivy wiki, a collection of useful information for th
 
 * [Plyer](https://github.com/kivy/plyer): a platform-independent api to use features commonly found on various platforms, notably mobile ones
 * [Pyjnius](https://github.com/kivy/pyjnius): a Python module to access Java class as Python class, using JNI.
-* [Python for Android](https://github.com/kivy/python-for-android): Access Android specific functionality
+* [Python for Android](http://python-for-android.readthedocs.io/): Access Android specific functionality
 * [Pyobjus](https://github.com/kivy/pyobjus): a Python module to access Objective-C class as Python class, using Objective-C runtime reflection
 * [Google Analytics and Monitoring](http://cheparev.com/kivy-recipe-google-analytics-and-bug-monitoring/): Kivy recipe for Google analytics, play services and bug reporting.
 * [Google Play Recipes](http://cheparev.com/kivy-recipe-google-play-services/): An example of a Google Play Services client.
