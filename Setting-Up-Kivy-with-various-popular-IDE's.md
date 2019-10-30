@@ -57,6 +57,8 @@ To install:
 * Select the jar file you just downloaded and PyCharm will present a dialog with filetypes ticked. Click OK.
 * Restart PyCharm for the changes to take effect.
 
+**Vote for Kivy support in PyCharm:** https://youtrack.jetbrains.com/issue/PY-8238
+
 # Other IDE's
 
 * [[How to use Python Tools for Visual Studio to develop and run Kivy Applications|https://groups.google.com/forum/#!topic/kivy-users/tZTuUzUHBwc/]]
