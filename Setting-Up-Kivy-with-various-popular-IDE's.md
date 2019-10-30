@@ -52,7 +52,7 @@ Xuton has kindly developed a file type extension that gives you full syntax high
 
 To install:
 
-* Download [this file](https://github.com/Zen-CODE/kivybits/blob/master/IDE/PyCharm_kv_completion.jar?raw=true).
+* Download [this file](https://github.com/Zen-CODE/kivybits/blob/master/IDE/PyCharm_kv_completion.jar?raw=true) (or newer [noembryo/KV4Jetbrains](https://github.com/noembryo/KV4Jetbrains/releases)).
 * On Pycharm’s main menu, click File -> Import (or Import Settings).
 * Select the jar file you just downloaded and PyCharm will present a dialog with filetypes ticked. Click OK.
 * Restart PyCharm for the changes to take effect.
