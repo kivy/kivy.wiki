@@ -33,7 +33,7 @@
 * Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
 
 ## Kivy Apps on Google Play
-* [[Ants Must Die|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Are you ready to smash some ants? Use your finger to smash and eliminate the ants while avoiding the bees.
+* [[Ants Must Die|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Turn your screen into an explosive battleground with this Ants shooting adventure.
 * [[CoinTex|https://play.google.com/store/apps/details?id=coin.tex.cointexreactfast&hl=en]]: CoinTex is a multi-level adventure game with the mission of collecting all coins which are randomly distributed.
 * [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
 * [[Game of Thrones CORRAL|https://play.google.com/store/apps/details?id=com.gotcorral.android.gotcorral1]]: Game of Thrones info and trivia - with all related data points linked together 
