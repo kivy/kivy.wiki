@@ -64,5 +64,6 @@ sValue will hold the id
 Done!
 
 ##Comments
-########\n
+########
+
 21.12.19/pekka: I also needed buttons with settings and used your code. It works well:)
