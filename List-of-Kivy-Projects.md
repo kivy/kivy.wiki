@@ -44,9 +44,11 @@
 * [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]]: An educational tool to help master basic mathematical skills.
 * [[Caterpillar Logic| https://play.google.com/store/apps/details?id=org.gromozeka1980.caterpillar_logic]]: Game of inductive reasoning similar to Zendo
 * [[C-simple|https://play.google.com/store/apps/details?id=darosior.csimple]]: A Bitcoin Lightning Network wallet.
+* [[Explore Montauban|https://play.google.com/store/apps/details?id=com.devocite.montauban]]: Multi-language (french only right now) application for discovering Montauban city in France - Includes video/audio stories, 360 panorama, 3D/VR map, using Kivy/ffpyplayer
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]: just another gem game
 * [[Gravity Ride|https://play.google.com/store/apps/details?id=org.test.spaceadv]]: Gather priceless space minerals, fight with gravity, exhibit your courage and strategic thinking 
 * [[Guess The Quote|https://play.google.com/store/apps/details?id=com.madhattersoft.guessthequote]]: Smart and funny game for those who like quotes. The goal is to guess which of the offered options was in the quote originally.
+* [[Ici Avant Lille|https://play.google.com/store/apps/details?id=com.iciavant.lille]]: With 2D map and 3D virtual reality, discover postcard from the 1st and 2nd World War at the same location as the photographer.
 * [[Immersion Coffee Timer|https://play.google.com/store/apps/details?id=com.feralrooster.immersioncoffeetimer]]: A timer for immersion coffee systems like the Clever Drip
 * [[Lebanese Payroll Calculator|https://play.google.com/store/apps/details?id=l.l.l.l]]
 * [[Match 3|https://play.google.com/store/apps/details?id=net.mechanicalcat.match3]]: match-3 gameplay distilled to its core
@@ -77,6 +79,7 @@
 * [[ColorfulSum|https://itunes.apple.com/jp/app/id1121897519]]
 * [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
+* [[Explore Montauban|https://apps.apple.com/app/id1489240372]]: Multi-language (french only right now) application for discovering Montauban city in France - Includes video/audio stories, 360 panorama, 3D/VR map, using Kivy/ffpyplayer
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
 * [[PILOT Design Hostel & Bar|https://itunes.apple.com/us/developer/carva-network-sociedade-unipessoal/id1165045075]]: Hostel App by By Carva Network Sociedade Unipessoal Lda
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
