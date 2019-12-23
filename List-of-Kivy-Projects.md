@@ -33,6 +33,7 @@
 * Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
 
 ## Kivy Apps on Google Play
+
 * [[Ants Must Die|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Turn your screen into an explosive battleground with this Ants shooting adventure.
 * [[CoinTex|https://play.google.com/store/apps/details?id=coin.tex.cointexreactfast&hl=en]]: CoinTex is a multi-level adventure game with the mission of collecting all coins which are randomly distributed.
 * [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
@@ -75,7 +76,6 @@
 * [[Barly - Find Beer You'll Love|https://itunes.apple.com/us/app/id1090690066]]
 * [[Chess Clock (by Erik Sandberg)|https://itunes.apple.com/us/app/chess-clock-by-erik-sandberg/id1447899935]]: A simple, stylish chess clock (available in U.S. App Store)!
 * [[Friendly Fitness|https://itunes.apple.com/us/app/friendly-fitness/id1455054506]]
-
 * [[ColorfulSum|https://itunes.apple.com/jp/app/id1121897519]]
 * [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
@@ -89,8 +89,6 @@
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 * [[Chicago Card Game|https://itunes.apple.com/us/app/chicago-card-game/id1148343291]]
 * [[Sadpanda Reader|https://itunes.apple.com/us/app/sadpanda-reader/id1166320655?ls=1&mt=8]]: A niche indie-manga reader!
-
-
 
 ## More Software Created Using Kivy
 
