@@ -80,6 +80,7 @@
 * [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Explore Montauban|https://apps.apple.com/app/id1489240372]]: Multi-language (french only right now) application for discovering Montauban city in France - Includes video/audio stories, 360 panorama, 3D/VR map, using Kivy/ffpyplayer
+* [[Ici Avant Lille|https://apps.apple.com/gt/app/ici-avant-lille-met/id1478708272]]: With 2D map and 3D virtual reality, discover postcard from the 1st and 2nd World War at the same location as the photographer.
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
 * [[PILOT Design Hostel & Bar|https://itunes.apple.com/us/developer/carva-network-sociedade-unipessoal/id1165045075]]: Hostel App by By Carva Network Sociedade Unipessoal Lda
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
