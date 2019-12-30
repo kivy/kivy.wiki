@@ -21,7 +21,7 @@ from android.runnable import run_on_ui_thread
                                                                                                 
 WebView = autoclass('android.webkit.WebView')                                                   
 WebViewClient = autoclass('android.webkit.WebViewClient')                                       
-activity = autoclass('org.renpy.android.PythonActivity').mActivity                              
+activity = autoclass('org.kivy.android.PythonActivity').mActivity                              
                                                                                                 
 class Wv(Widget):                                                                               
     def __init__(self, **kwargs):                                                               
@@ -57,7 +57,7 @@ from android.runnable import run_on_ui_thread
 
 WebView = autoclass('android.webkit.WebView')
 WebViewClient = autoclass('android.webkit.WebViewClient')
-activity = autoclass('org.renpy.android.PythonActivity').mActivity
+activity = autoclass('org.kivy.android.PythonActivity').mActivity
 
 
 class Wv(Widget):
