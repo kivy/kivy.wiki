@@ -1,5 +1,7 @@
 **Instructions for creating a signed, release APK, suitable for the Google Play Store**
 
+_To make things easier, you should do all these commands in the same terminal, especially the steps 2 and 3 as step 3 depends on the exported variables, and `export` only affect the current shell (the program that runs in the terminal) session. Step 1 is only needed the first time you do a release, as you'll reuse your keys for subsequent releases, make sure not to erase your `~/keystore` directory, or you won't be able to release updates to your app._
+
 0. You need to know about the Android APK signing process. If you do not, start by reading the official [Sign Your App](https://developer.android.com/studio/publish/app-signing.html) documentation.
 
 1. You need to create the key:
@@ -14,7 +16,7 @@
         $ export P4A_RELEASE_KEYALIAS_PASSWD=android
         $ export P4A_RELEASE_KEYALIAS=<your-key-alias>
 
-3. Make release apk (will be signed automatically):
+3. Make release apk (will be signed automatically) using the :
 
         $ cd <your-project-folder>
         $ buildozer -v android release
