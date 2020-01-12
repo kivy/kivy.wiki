@@ -6,7 +6,7 @@ _To make things easier, you should do all these commands in the same terminal, e
 
 1. You need to create the key:
 
-        $ mkdir ~/keystores/
+        $ mkdir -p ~/keystores/
         $ keytool -genkey -v -keystore ~/keystores/<your-new-key>.keystore -alias <your-key-alias> -keyalg RSA -keysize 2048 -validity 10000
 
 2. Than export some variables:
