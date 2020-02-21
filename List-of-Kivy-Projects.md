@@ -1,11 +1,12 @@
 ## From Kivy's Application Gallery
 
 **[[The Gallery|http://kivy.org/#gallery]]**
-
-* [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
+* [[motorcycle dashboard|https://youtu.be/ygS4oYh17lc]] by mochamad burhanudin
+*  [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
 * [[Processcraft|https://www.youtube.com/watch?v=9rk9OQLSoJw]] by [[Showgen Ltd|http://showgen.com/]] (broken link)
 * [[TicTacTouch|https://www.youtube.com/watch?v=FhRXAD8-UkE]] by Dominique Burnand and Livio Conzett
-* [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
+* 
+[[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
 * [[Kaleidoscope|http://github.com/tito/kaleidoscope/]] by [[Erasme|http://erasme.org/]]
 * [[Touch Live|http://github.com/grmcom/touchlive/]] by Graham Comerford
 * [[Icarus Touch|https://github.com/stocyr/icarustouch]] by Cyril Stoller from [[Liquid Rain|http://www.liquidrain.net/]]
