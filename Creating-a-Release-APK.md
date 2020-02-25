@@ -9,12 +9,29 @@ _To make things easier, you should do all these commands in the same terminal, e
         $ mkdir -p ~/keystores/
         $ keytool -genkey -v -keystore ~/keystores/<your-new-key>.keystore -alias <your-key-alias> -keyalg RSA -keysize 2048 -validity 10000
 
-2. Than export some variables:
+[ Addition by HeRo002, Feb. 25, 2020:
+'keytool' does not like non-English characters in passwords.
+'keytool' says: Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using:
+
+        $ keytool -importkeystore -srckeystore ~/keystores/<your-new-key>.keystore -destkeystore ~/keystores/<your-new-key>.keystore -deststoretype pkcs12
+
+But that form of the command only seems to work if the 2 passwords are identical. ]
+
+2. Then export some variables:
 
         $ export P4A_RELEASE_KEYSTORE=~/keystores/<your-new-key>.keystore
         $ export P4A_RELEASE_KEYSTORE_PASSWD=android
         $ export P4A_RELEASE_KEYALIAS_PASSWD=android
         $ export P4A_RELEASE_KEYALIAS=<your-key-alias>
+
+[ Addition by HeRo002, Feb. 25, 2020:
+I have not yet gotten this procedure to work, but it helped a lot when I replaced line 2 and 3 in the above with this...:
+
+        $ export P4A_RELEASE_KEYSTORE_PASSWD="<your-keystore-password>"
+        $ export P4A_RELEASE_KEYALIAS_PASSWD="<your-key-alias-password>"
+
+PS: It seems that people generally prefer to use the same password for <your-keystore-password> and <your-key-alias-password>. ]
 
 3. Make release apk (will be signed automatically) using the :
 
