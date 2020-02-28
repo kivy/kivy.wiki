@@ -28,9 +28,9 @@ But that form of the command only seems to work if the 2 passwords are identical
         $ export P4A_RELEASE_KEYALIAS_PASSWD=android
         $ export P4A_RELEASE_KEYALIAS=<your-key-alias>
 
-[ Addition by HeRo002, Feb. 25, 2020:
+[ Addition by HeRo002, Feb. 28, 2020:
 
-I have not yet gotten this procedure to work, but it helped a lot when I replaced line 2 and 3 in the above with this...:
+NB! Replace line 2 and 3 in the above with this...:
 
         $ export P4A_RELEASE_KEYSTORE_PASSWD="<your-keystore-password>"
         $ export P4A_RELEASE_KEYALIAS_PASSWD="<your-key-alias-password>"
