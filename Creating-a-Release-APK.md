@@ -44,7 +44,7 @@ PS: It seems that people generally prefer to use 2 identical passwords. ]
 
 [ HeRo002, March 2, 2020:
 
-Experience of mine and others show that the following step 4 corrupts the APK file! You cannot 'zipalign' it AFTER signing it. I don't know yet if zipalign is necessary or if you can do it before signing... 
+Experience of mine and others show that the following step 4 corrupts the APK file! You cannot 'zipalign' it AFTER signing it. Simply omitting this Step 4 seems to solve the problems...
 
 4. Optimize it:
 
