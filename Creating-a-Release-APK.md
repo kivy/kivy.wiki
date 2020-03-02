@@ -42,6 +42,10 @@ PS: It seems that people generally prefer to use 2 identical passwords. ]
         $ cd <your-project-folder>
         $ buildozer -v android release
 
+[ HeRo002, March 2, 2020:
+
+Experience of mine and others show that the following step 4 corrupts the APK file! You cannot 'zipalign' it AFTER signing it. I don't know yet if zipalign is necessary or if you can do it before signing... 
+
 4. Optimize it:
 
-        $ ~/.buildozer/android/platform/android-sdk-20/build-tools/23.0.1/zipalign -v 4 ./bin/Your-App-0.1-release.apk ./bin/Your-App-0.1-release-optimized.apk
+        $ ~/.buildozer/android/platform/android-sdk-20/build-tools/23.0.1/zipalign -v 4 ./bin/Your-App-0.1-release.apk ./bin/Your-App-0.1-release-optimized.apk ]
