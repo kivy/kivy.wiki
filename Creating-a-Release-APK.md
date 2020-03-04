@@ -42,9 +42,9 @@ PS: It seems that people generally prefer to use 2 identical passwords. ]
         $ cd <your-project-folder>
         $ buildozer -v android release
 
-[ HeRo002, March 2, 2020:
+[ HeRo002, edited again March 4, 2020:
 
-Experience of mine and others show that the following step 4 corrupts the APK file! You cannot 'zipalign' it AFTER signing it. Simply omitting this Step 4 seems to solve the problems...
+Experience of mine and others show that the following step 4 corrupts the APK file! You cannot 'zipalign' it AFTER signing it. Simply skip Step 4. You will get a warning in Google Play Console that the APK package is not optimized, but that is not a real problem... 
 
 4. Optimize it:
 
