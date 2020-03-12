@@ -19,8 +19,10 @@ def do_vibrate(self, pattern):
     if vibrator.hasVibrator():
         vibrator.vibrate(pattern)
     else:
-        print("Your device does not have a vibration motor."')
+        print("Your device does not have a vibration motor.")
 ```
 
 ##Comments
 # Section for user comments
+
+There was a mistyped ' in print statement. ~Pawek
