@@ -6,7 +6,7 @@ It's assumed that you already know how to create a service using [Python-for-And
 
     if __name__ == '__main__':
         while True:
-            print "myapp service"
+            print ("myapp service")
             sleep(5)
 
 We need to listen to the boot complete event in Android, so add "RECEIVE_BOOT_COMPLETED" in your buildozer.spec file under android.permissions
