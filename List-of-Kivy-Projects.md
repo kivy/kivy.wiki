@@ -35,7 +35,7 @@
 
 ## Kivy Apps on Google Play
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories
-* [[Ants Must Die|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Turn your screen into an explosive battleground with this Ants shooting adventure.
+* [[Ants Pop|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Tap your screen to shoot and pop all the ants. Let none escape.
 * [[CoinTex|https://play.google.com/store/apps/details?id=coin.tex.cointexreactfast&hl=en]]: CoinTex is a multi-level adventure game with the mission of collecting all coins which are randomly distributed.
 * [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
 * [[Game of Thrones CORRAL|https://play.google.com/store/apps/details?id=com.gotcorral.android.gotcorral1]]: Game of Thrones info and trivia - with all related data points linked together 
