@@ -34,6 +34,7 @@
 * Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
 
 ## Kivy Apps on Google Play
+* [[EasyWeather|https://play.google.com/store/apps/details?id=org.sivaram.easyweather]]: A live weather app with 5day forecast too. By GrandmasterSivaram
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
 * [[Ants Pop|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Tap your screen to shoot and pop all the ants. Let none escape.
 * [[CoinTex|https://play.google.com/store/apps/details?id=coin.tex.cointexreactfast&hl=en]]: CoinTex is a multi-level adventure game with the mission of collecting all coins which are randomly distributed.
