@@ -69,6 +69,7 @@
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
+* [[Wormhole|https://play.google.com/store/apps/details?id=com.pavelsof.wormhole]]: An [[open-source|https://github.com/pavelsof/mobile-wormhole]] Android client for the Magic Wormhole protocol.
 
 
 ## Kivy Apps in the Apple App Store
