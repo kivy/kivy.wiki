@@ -1,26 +1,26 @@
 ## From [[Kivy's Application Gallery|http://kivy.org/#gallery]]
 
+* [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
+* [[Icarus Touch|https://github.com/stocyr/icarustouch]] by Cyril Stoller from [[Liquid Rain|http://www.liquidrain.net/]]
+* [[Kaleidoscope|http://github.com/tito/kaleidoscope/]] by [[Erasme|http://erasme.org/]]
 * [[motorcycle dashboard|https://youtu.be/ygS4oYh17lc]] by mochamad burhanudin
 * [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
-* [[Processcraft|https://www.youtube.com/watch?v=9rk9OQLSoJw]] by [[Showgen Ltd|http://showgen.com/]] (broken link)
-* [[TicTacTouch|https://www.youtube.com/watch?v=FhRXAD8-UkE]] by Dominique Burnand and Livio Conzett
-* [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
-* [[Kaleidoscope|http://github.com/tito/kaleidoscope/]] by [[Erasme|http://erasme.org/]]
-* [[Touch Live|http://github.com/grmcom/touchlive/]] by Graham Comerford
-* [[Icarus Touch|https://github.com/stocyr/icarustouch]] by Cyril Stoller from [[Liquid Rain|http://www.liquidrain.net/]]
-* [[The noBOOTH|http://thenobooth.com/]] by [[Fresk interactive|http://fresk.co/]]
 * [[Plane White|https://github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
+* [[Processcraft|https://www.youtube.com/watch?v=9rk9OQLSoJw]] by [[Showgen Ltd|http://showgen.com/]] (broken link)
+* [[The noBOOTH|http://thenobooth.com/]] by [[Fresk interactive|http://fresk.co/]]
+* [[TicTacTouch|https://www.youtube.com/watch?v=FhRXAD8-UkE]] by Dominique Burnand and Livio Conzett
+* [[Touch Live|http://github.com/grmcom/touchlive/]] by Graham Comerford
 
 
-## [[Kivy's Programming Contest|http://kivy.org/#contest]]
+## From [[Kivy's Programming Contest|http://kivy.org/#contest]]
 
-### From Kivy's First Programming Contest
+### Kivy's First Programming Contest
 
 * 1st Place: [[Deflectouch|http://github.com/stocyr/deflectouch/]] by Cyril Stoller
 * 2nd Place: [[Fishlife|http://github.com/zogg/fishlife]] by Zogg
 * 3rd Place: [[Memorykivy|http://github.com/niavlys/memorykivy/]] by Niavlys
 
-### From Kivy's Second Programming Contest
+### Kivy's Second Programming Contest
 
 * 1st place: [Opolo](https://github.com/valentin12/kivy_frogs), by Valentin Pratz
 * 2nd place: [Grashof's condition (fourbar)](https://github.com/tygart/fourbar), by Ken Geronilla
@@ -30,6 +30,7 @@
 
 * Kivy App of the Month, January 2015: [Best Vibrator (Material)](https://plus.google.com/102482050431251779760/posts/KrL4EGFQajj)
 * Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
+
 
 ## Kivy Apps on Google Play
 
@@ -69,6 +70,7 @@
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
 
+
 ## Kivy Apps in the Apple App Store
 
 * [[100 Days of Fitness|https://apps.apple.com/us/app/100-days-of-fitness/id1468049372]]
@@ -91,6 +93,7 @@
 * [[Sentinel MotionView|https://apps.apple.com/us/app/sentinel-motionview/id1472799305]] An app that controls wireless sensors developed by Ridgetop Group, Inc.
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
 
+
 ## More Software Created Using Kivy
 
 * [[37.6: A Strategic Game of Dice Placement|https://github.com/spillz/37.6]]: An electronic version of Artem Borovkov's 37.6
@@ -111,6 +114,7 @@
 * [[Salle Interactive Handicap|http://devocite.com/?page_id=51]] - an interactive room for disabled people using Kivy, Kinect, and OpenCV.
 * [[Segreto 3|https://github.com/anselm94/segreto-3]]: A simple secret ideating app with AES256 encryption and Flat UI themed
 * [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
+
 
 ## Videos of more Kivy Projects we found on YouTube
 
