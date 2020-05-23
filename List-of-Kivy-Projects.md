@@ -1,12 +1,10 @@
-## From Kivy's Application Gallery
+## From [[Kivy's Application Gallery|http://kivy.org/#gallery]]
 
-**[[The Gallery|http://kivy.org/#gallery]]**
 * [[motorcycle dashboard|https://youtu.be/ygS4oYh17lc]] by mochamad burhanudin
-*  [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
+* [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
 * [[Processcraft|https://www.youtube.com/watch?v=9rk9OQLSoJw]] by [[Showgen Ltd|http://showgen.com/]] (broken link)
 * [[TicTacTouch|https://www.youtube.com/watch?v=FhRXAD8-UkE]] by Dominique Burnand and Livio Conzett
-* 
-[[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
+* [[Bargenius|http://fresklabs.com/projects/bargenius]] by [[Fresk interactive|http://fresk.co/]]
 * [[Kaleidoscope|http://github.com/tito/kaleidoscope/]] by [[Erasme|http://erasme.org/]]
 * [[Touch Live|http://github.com/grmcom/touchlive/]] by Graham Comerford
 * [[Icarus Touch|https://github.com/stocyr/icarustouch]] by Cyril Stoller from [[Liquid Rain|http://www.liquidrain.net/]]
@@ -14,7 +12,7 @@
 * [[Plane White|https://github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
 
 
-## **[[Kivy's Programming Contest|http://kivy.org/#contest]]**
+## [[Kivy's Programming Contest|http://kivy.org/#contest]]
 
 ### From Kivy's First Programming Contest
 
@@ -34,21 +32,22 @@
 * Kivy App of the Month, February 2015: [Pithon](https://plus.google.com/102482050431251779760/posts/WKzuMWWx7xU)
 
 ## Kivy Apps on Google Play
-* [[EasyWeather|https://play.google.com/store/apps/details?id=org.sivaram.easyweather]]: A live weather app with 5day forecast too. By GrandmasterSivaram
-* [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
-* [[Ants Pop|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Tap your screen to shoot and pop all the ants. Let none escape.
-* [[CoinTex|https://play.google.com/store/apps/details?id=coin.tex.cointexreactfast&hl=en]]: CoinTex is a multi-level adventure game with the mission of collecting all coins which are randomly distributed.
-* [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
-* [[Game of Thrones CORRAL|https://play.google.com/store/apps/details?id=com.gotcorral.android.gotcorral1]]: Game of Thrones info and trivia - with all related data points linked together 
+
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
 * [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]: puzzle game
+* [[Ants Pop|https://play.google.com/store/apps/details?id=com.demamo.amd]]: Tap your screen to shoot and pop all the ants. Let none escape.
 * [[Barly - Find Beer You'll Love|https://play.google.com/store/apps/details?id=org.topbanana.barly]]
+* [[C-simple|https://play.google.com/store/apps/details?id=darosior.csimple]]: A Bitcoin Lightning Network wallet.
 * [[CAMI Speedtest Lite|https://play.google.com/store/apps/details?id=speedtest.maths.camiweb.com&hl=en]]: An educational tool to help master basic mathematical skills.
 * [[Caterpillar Logic| https://play.google.com/store/apps/details?id=org.gromozeka1980.caterpillar_logic]]: Game of inductive reasoning similar to Zendo
-* [[C-simple|https://play.google.com/store/apps/details?id=darosior.csimple]]: A Bitcoin Lightning Network wallet.
+* [[CoinTex|https://play.google.com/store/apps/details?id=coin.tex.cointexreactfast&hl=en]]: CoinTex is a multi-level adventure game with the mission of collecting all coins which are randomly distributed.
+* [[EasyWeather|https://play.google.com/store/apps/details?id=org.sivaram.easyweather]]: A live weather app with 5day forecast too. By GrandmasterSivaram
 * [[Explore Montauban|https://play.google.com/store/apps/details?id=com.devocite.montauban]]: Multi-language (french only right now) application for discovering Montauban city in France - Includes video/audio stories, 360 panorama, 3D/VR map, using Kivy/ffpyplayer
+* [[ExTrac: expense tracker|https://play.google.com/store/apps/details?id=org.abhawsingka.extrac]]
 * [[Flat Jewels|http://play.google.com/store/apps/details?id=com.meltingrocks.flatjewels]]: just another gem game
+* [[Game of Thrones CORRAL|https://play.google.com/store/apps/details?id=com.gotcorral.android.gotcorral1]]: Game of Thrones info and trivia - with all related data points linked together 
+* [[Chicago Card Game|https://play.google.com/store/apps/details?id=net.roadtrip2001.kivychicago]]
 * [[Gravity Ride|https://play.google.com/store/apps/details?id=org.test.spaceadv]]: Gather priceless space minerals, fight with gravity, exhibit your courage and strategic thinking 
 * [[Guess The Quote|https://play.google.com/store/apps/details?id=com.madhattersoft.guessthequote]]: Smart and funny game for those who like quotes. The goal is to guess which of the offered options was in the quote originally.
 * [[Ici Avant Lille|https://play.google.com/store/apps/details?id=com.iciavant.lille]]: With 2D map and 3D virtual reality, discover postcard from the 1st and 2nd World War at the same location as the photographer.
@@ -60,6 +59,7 @@
 * [[MyPortfolio|https://play.google.com/store/apps/details?id=org.demaertelaere.myportfolio]]: MyPortfolio manages your financial portfolio of securities (stocks, funds, indexes, ...)
 * [[OSAVA|https://play.google.com/store/apps/details?id=org.nsit.osava]]: Operating System Algorithms Visualization App
 * [[Pyonic interpreter|https://play.google.com/store/apps/details?id=net.inclem.pyonicinterpreter]] A Python interpreter GUI
+* [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 * [[Rocket Kite|https://play.google.com/store/apps/details?id=rocketkite.rocketkite]]: Fly your rocket kite among the planets in this colorful space simulator (pure kivy, [[github|https://github.com/oOo0oOo/RocketKite]]). 
 * [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]]: Text to speech app
@@ -67,8 +67,7 @@
 * [[Smite Damage Calculator|https://play.google.com/store/apps/details?id=org.helio.cikh]]: A calculator for a MOBA game.
 * [[Space Ravens|https://play.google.com/store/apps/details?id=org.test.spaceravens]]: A classic top down 2d space shooter.
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
-* [[Chicago Card Game|https://play.google.com/store/apps/details?id=net.roadtrip2001.kivychicago]]
-* [[ExTrac: expense tracker|https://play.google.com/store/apps/details?id=org.abhawsingka.extrac]]
+* [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
 
 ## Kivy Apps in the Apple App Store
 
@@ -77,41 +76,41 @@
 * [[Angry-Blocks|https://itunes.apple.com/us/app/processcraft/id792957932]]
 * [[Barly - Find Beer You'll Love|https://itunes.apple.com/us/app/id1090690066]]
 * [[Chess Clock (by Erik Sandberg)|https://itunes.apple.com/us/app/chess-clock-by-erik-sandberg/id1447899935]]: A simple, stylish chess clock (available in U.S. App Store)!
-* [[Friendly Fitness|https://itunes.apple.com/us/app/friendly-fitness/id1455054506]]
+* [[Chicago Card Game|https://itunes.apple.com/us/app/chicago-card-game/id1148343291]]
 * [[ColorfulSum|https://itunes.apple.com/jp/app/id1121897519]]
 * [[COLORCULATE!|https://itunes.apple.com/jp/app/id1129611604]]
 * [[CAMI SpeedLite|https://itunes.apple.com/us/app/cami-speedlite/id733712618]]
 * [[Explore Montauban|https://apps.apple.com/app/id1489240372]]: Multi-language (french only right now) application for discovering Montauban city in France - Includes video/audio stories, 360 panorama, 3D/VR map, using Kivy/ffpyplayer
+* [[Friendly Fitness|https://itunes.apple.com/us/app/friendly-fitness/id1455054506]]
 * [[Ici Avant Lille|https://apps.apple.com/gt/app/ici-avant-lille-met/id1478708272]]: With 2D map and 3D virtual reality, discover postcard from the 1st and 2nd World War at the same location as the photographer.
 * [[Panorama|https://itunes.apple.com/us/app/panorama-le-fresnoy/id1034743913?l=fr&ls=1&mt=8]]: Online french catalog of Fresnoy current exhibition (updated each year)
 * [[PILOT Design Hostel & Bar|https://itunes.apple.com/us/developer/carva-network-sociedade-unipessoal/id1165045075]]: Hostel App by By Carva Network Sociedade Unipessoal Lda
 * [[ProcessCraft|https://itunes.apple.com/us/app/processcraft/id526377075]]
 * [[Quizzn|https://itunes.apple.com/us/app/quizzn/id848759338]]
+* [[Sadpanda Reader|https://itunes.apple.com/us/app/sadpanda-reader/id1166320655?ls=1&mt=8]]: A niche indie-manga reader!
 * [[Sentinel MotionView|https://apps.apple.com/us/app/sentinel-motionview/id1472799305]] An app that controls wireless sensors developed by Ridgetop Group, Inc.
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
-* [[Chicago Card Game|https://itunes.apple.com/us/app/chicago-card-game/id1148343291]]
-* [[Sadpanda Reader|https://itunes.apple.com/us/app/sadpanda-reader/id1166320655?ls=1&mt=8]]: A niche indie-manga reader!
 
 ## More Software Created Using Kivy
 
-* [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
-* [[Museotouch|http://devocite.com/?page_id=406]]: open source software for browsing a museum collection
-* [[Salle Interactive Handicap|http://devocite.com/?page_id=51]] - an interactive room for disabled people using Kivy, Kinect, and OpenCV.
-* A program for exploring the history of Pierre and Marie Curie, currently part of an exhibit at the [[Curie Museum|http://curie.fr/en/fondation/curie-museum]] in Paris.
-* [[Rentouch|http://rentouch.ch]] is using Kivy in some of [[Their software products|http://rentouch.ch/index.php?id=148]].
-* [[Orca Open Remote Control Application|http://www.orca-remote.org]]: A configurable remote control to control your home theater
-* [[Electro•pocalypse|http://stratolab.com/electropocalypse/]]: A puzzle game about electricity
-* [[Alamot's Matchstick Puzzles: Free Windows Demo|http://www.mediafire.com/download/wecz0canu537kc9/demo_setup.zip]]
 * [[37.6: A Strategic Game of Dice Placement|https://github.com/spillz/37.6]]: An electronic version of Artem Borovkov's 37.6
-* [[ELiDE: the Extensible Development Environment for the Life Simulator Engine|https://github.com/LogicalDash/LiSE]]: a visual editor for an engine for simulation games, which uses a rules engine to manipulate a graph based world model
-* [[Composite Index Modeler|https://github.com/gouzouni/Composite-Index-Modeler]]: Composite Index Modeler (CIM) provides a basic set of tools for the creation and visualization of an Index
-* [[Liatris|http://liatris.org]]:  A robotic, open-source project that determines any object’s exact pose and identity using a touch screen and RFID reader. It's primarily programmed in ROS, Kivy and Python.
-* [[Kivy 3D GUI|https://github.com/kpiorno/kivy3dgui]]: A pure Kivy library to display and interact with Kivy widgets in a 3D mesh.
-* [[Electrum|https://electrum.org/#android]]: A Bitcoin wallet for Android.
-* [[Segreto 3|https://github.com/anselm94/segreto-3]]: A simple secret ideating app with AES256 encryption and Flat UI themed
-* [[LinkArcheiver|https://github.com/Mohamad1994HD/LinkArchiever.git]]: Link Archeiver by Mohamad Al-hd
+* [[Alamot's Matchstick Puzzles: Free Windows Demo|http://www.mediafire.com/download/wecz0canu537kc9/demo_setup.zip]]
 * [[Chess Clock|https://github.com/engSERGIU/Chess-Clock]]: Chess Clock
+* [[Composite Index Modeler|https://github.com/gouzouni/Composite-Index-Modeler]]: Composite Index Modeler (CIM) provides a basic set of tools for the creation and visualization of an Index
+* A program for exploring the history of Pierre and Marie Curie, currently part of an exhibit at the [[Curie Museum|http://curie.fr/en/fondation/curie-museum]] in Paris.
+* [[Electro•pocalypse|http://stratolab.com/electropocalypse/]]: A puzzle game about electricity
+* [[Electrum|https://electrum.org/#android]]: A Bitcoin wallet for Android.
+* [[ELiDE: the Extensible Development Environment for the Life Simulator Engine|https://github.com/LogicalDash/LiSE]]: a visual editor for an engine for simulation games, which uses a rules engine to manipulate a graph based world model
+* [[Kivy 3D GUI|https://github.com/kpiorno/kivy3dgui]]: A pure Kivy library to display and interact with Kivy widgets in a 3D mesh.
 * [[KrySA|https://github.com/KeyWeeUsr/KrySA]]: Statistical analysis for rats
+* [[Liatris|http://liatris.org]]:  A robotic, open-source project that determines any object’s exact pose and identity using a touch screen and RFID reader. It's primarily programmed in ROS, Kivy and Python.
+* [[LinkArcheiver|https://github.com/Mohamad1994HD/LinkArchiever.git]]: Link Archeiver by Mohamad Al-hd
+* [[Museotouch|http://devocite.com/?page_id=406]]: open source software for browsing a museum collection
+* [[Orca Open Remote Control Application|http://www.orca-remote.org]]: A configurable remote control to control your home theater
+* [[Rentouch|http://rentouch.ch]] is using Kivy in some of [[Their software products|http://rentouch.ch/index.php?id=148]].
+* [[Salle Interactive Handicap|http://devocite.com/?page_id=51]] - an interactive room for disabled people using Kivy, Kinect, and OpenCV.
+* [[Segreto 3|https://github.com/anselm94/segreto-3]]: A simple secret ideating app with AES256 encryption and Flat UI themed
+* [[Table AtomineralTouch|http://devocite.com/?page_id=49]] - A touch screen system for browsing a mineral collection, installed in a Museum in Lille.
 
 ## Videos of more Kivy Projects we found on YouTube
 
