@@ -70,6 +70,7 @@
 * [[Time Control Chess Clock|https://play.google.com/store/apps/details?id=com.timecontrol.jl]]
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
 * [[Wormhole|https://play.google.com/store/apps/details?id=com.pavelsof.wormhole]]: An [[open-source|https://github.com/pavelsof/mobile-wormhole]] Android client for the Magic Wormhole protocol.
+* [[Virus Busters|https://play.google.com/store/apps/details?id=com.daytripper1989.virusbusters]]: A game to fight viruses in your area that uses augmented reality simulating the direction of the virus from your location.
 
 
 ## Kivy Apps in the Apple App Store
