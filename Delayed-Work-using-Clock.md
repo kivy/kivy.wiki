@@ -10,7 +10,6 @@ You can create one image per frame for example, then the UI will be not stuck at
 ## Usage
 
 ```
-#!python
 from kivy.clock import Clock
 
 def delayed_work(func, items, delay=0):
@@ -36,7 +35,3 @@ items = ['img1.png', 'img2.png', 'toto.png', 'azdmlk.png']
 delayed_work(create_image, items)
 
 ```
-
-
-##Comments
-Add your comments here...
