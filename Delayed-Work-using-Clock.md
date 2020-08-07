@@ -23,10 +23,12 @@ def delayed_work(func, items, delay=0):
             return False
         Clock.schedule_once(_delayed_work, delay)
     Clock.schedule_once(_delayed_work, delay)
+```
 
 #
 # Usage example
 #
+```
 def create_image(filename):
   image = Image(source=filename)
   my_container.add_widget(image)
