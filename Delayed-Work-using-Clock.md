@@ -25,9 +25,7 @@ def delayed_work(func, items, delay=0):
     Clock.schedule_once(_delayed_work, delay)
 ```
 
-#
-# Usage example
-#
+### Usage example
 ```
 def create_image(filename):
   image = Image(source=filename)
