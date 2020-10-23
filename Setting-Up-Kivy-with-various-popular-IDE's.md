@@ -65,5 +65,6 @@ To install:
 * [[kivy-eclipse-and-pydev-also-pypy|http://stackoverflow.com/questions/9768489/kivy-eclipse-and-pydev-also-pypy]]
 * [[How to Set up Wing IDE for Kivy on Windows|http://www.blog.pythonlibrary.org/2013/11/18/how-to-set-up-wing-ide-for-kivy-on-windows/]]
 * [[Kv language definition file for gedit|https://wiki.gnome.org/Projects/GtkSourceView/LanguageDefinitions?action=AttachFile&do=view&target=kv.lang]]
+* [[Kv language definition file Kate/KDevelop|https://github.com/gbm001/kate_kv_syntax_highlight/blob/main/kv.xml]]
 * In the [[eric6 IDE|http://eric-ide.python-projects.org/]] select the menu item `Plugins->Plugin Repository` and then select `Project, Kivy` and then click on `Download & Install` button.
 * In [[SynWrite and CudaText|http://uvviewsoft.com]] editors, Kivy syntax lexer is available, in Addon Manager(s).
