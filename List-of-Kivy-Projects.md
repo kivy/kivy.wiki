@@ -33,8 +33,7 @@
 
 
 ## Kivy Apps on Google Play
-* [[VideoPy:|https://play.google.com/store/apps/details?id=org.videopy.videopy]]: Video Player
-* [[PyBird:|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]] :Simple game
+
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
 * [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]: puzzle game
@@ -72,6 +71,8 @@
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
 * [[Wormhole|https://play.google.com/store/apps/details?id=com.pavelsof.wormhole]]: An [[open-source|https://github.com/pavelsof/mobile-wormhole]] Android client for the Magic Wormhole protocol.
 * [[Virus Busters|https://play.google.com/store/apps/details?id=com.daytripper1989.virusbusters]]: A game to fight viruses in your area that uses augmented reality simulating the direction of the virus from your location.
+* [[VideoPy:|https://play.google.com/store/apps/details?id=org.videopy.videopy]]: Video Player
+* [[PyBird:|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]] :Simple game
 
 
 ## Kivy Apps in the Apple App Store
