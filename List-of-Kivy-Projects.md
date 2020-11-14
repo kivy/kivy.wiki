@@ -33,7 +33,7 @@
 
 
 ## Kivy Apps on Google Play
-*[[VideoPy:|https://play.google.com/store/apps/details?id=org.videopy.videopy]]: Video Player
+* [[VideoPy:|https://play.google.com/store/apps/details?id=org.videopy.videopy]]: Video Player
 * [[PyBird:|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]] :Simple game
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
