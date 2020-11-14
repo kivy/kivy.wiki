@@ -33,7 +33,7 @@
 
 
 ## Kivy Apps on Google Play
-
+* [[PyBird:|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]] :Simple game
 * [[AirHawking|https://play.google.com/store/apps/details?id=com.goshfather.airhawking.airhawking&hl=en]]: Use your device to make another say anything you want.
 * [[Alamot's Matchstick Puzzles|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_full]]
 * [[Alamot's Matchstick Puzzles: Free Demo|https://play.google.com/store/apps/details?id=eu.alamot.matchsticks_demo]]: puzzle game
