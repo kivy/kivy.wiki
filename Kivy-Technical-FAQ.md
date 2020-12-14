@@ -27,4 +27,4 @@ You have to use pyjnius, java, or c for now.  Some work for BLE at https://githu
 
 * How do I make a background service?
 
-Java and manifest changes are needed.
+Java and manifest changes are needed.  Some information at [[Android-Background-Services]]
