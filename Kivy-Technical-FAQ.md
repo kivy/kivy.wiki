@@ -4,6 +4,13 @@ A place to document miscellaneous Kivy programming tips, tricks, hacks, etc.
 ## KVLANG FAQ
 
 ## Kivy Python FAQ
+* How do I access Bluetooth?
+
+You have to use pyjnius, java, or c for now.  Some work for BLE at https://github.com/xloem/kivy-gattlib .
+
+* How do I make a background service?
+
+Java and manifest changes are needed.
 
 ## Miscellany
 * When do I make a property a Kivy class-level property, and when should I not?
