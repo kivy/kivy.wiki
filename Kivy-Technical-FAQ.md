@@ -13,7 +13,7 @@ You have to use pyjnius, java, or c for now.  Some work for BLE at https://githu
 
 * How do I make a background service?
 
-Java and manifest changes are needed.  Some information at [[Android-Background-Services]]
+This is documented at https://github.com/kivy/python-for-android/blob/develop/doc/source/services.rst .  Some information regarding pinning services to prevent closure at [[Android-Background-Services]]
 
 * When making a recipe, how do I get java files into the apk?
 
