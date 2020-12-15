@@ -5,6 +5,20 @@ A place to document miscellaneous Kivy programming tips, tricks, hacks, etc.
 
 ## Kivy Python FAQ
 
+### Android FAQ
+
+* How do I access Bluetooth on Android?
+
+You have to use pyjnius, java, or c for now.  Some work for BLE at https://github.com/xloem/kivy-gattlib .
+
+* How do I make a background service?
+
+Java and manifest changes are needed.  Some information at [[Android-Background-Services]]
+
+* When making a recipe, how do I get java files into the apk?
+
+Your recipe should copy any .java or .class files to `self.ctx.javaclass_dir` in the `postbuild_arch(self, arch)` method.  This folder will be included in the java classpath.  See the [pyjnius recipe](https://github.com/kivy/python-for-android/blob/develop/pythonforandroid/recipes/pyjnius/__init__.py) for an example.
+
 ## Miscellany
 * When do I make a property a Kivy class-level property, and when should I not?
 
@@ -18,13 +32,3 @@ Recall from the [Kivy Properties documentation](http://kivy.org/docs/api-kivy.pr
     The same instance of a property is shared across multiple widget instances.
 
 Thus, if you think you will want to use any of those services in conjunction with an attribute, you should probably default to making that attribute a Kivy property.  (Occasionally there may be a performance penalty in doing so, but generally speaking, it is advisable to err on the side of using what the Kivy devs have provided, and then later re-factor if such a performance hit becomes noticeable and detrimental.  Just remember to avoid using Kivy "keywords," which vary somewhat from class to class, when re-factoring, lest you over-ride something unintentionally.)  
-
-## Android FAQ
-
-* How do I access Bluetooth on Android?
-
-You have to use pyjnius, java, or c for now.  Some work for BLE at https://github.com/xloem/kivy-gattlib .
-
-* How do I make a background service?
-
-Java and manifest changes are needed.  Some information at [[Android-Background-Services]]
