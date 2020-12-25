@@ -97,7 +97,7 @@
 * [[Sadpanda Reader|https://itunes.apple.com/us/app/sadpanda-reader/id1166320655?ls=1&mt=8]]: A niche indie-manga reader!
 * [[Sentinel MotionView|https://apps.apple.com/us/app/sentinel-motionview/id1472799305]] An app that controls wireless sensors developed by Ridgetop Group, Inc.
 * [[SpaceSheep Enterprises LLC: Number Lane|https://itunes.apple.com/us/app/number-lane/id727047621]]
-* [[Hitsuji Kazoete!(Count Sheep)|https://apps.apple.com/jp/app/ひつじかぞえて/id1544717486]]
+* [[Hitsuji Kazoete! (Count Sheep)|https://apps.apple.com/jp/app/ひつじかぞえて/id1544717486]]
 
 ## More Software Created Using Kivy
 
