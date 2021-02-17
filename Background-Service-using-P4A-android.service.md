@@ -1,3 +1,14 @@
+In `buildozer.spec`, declare the service as foreground service and request `FOREGROUND_SERVICE` permission:
+
+```
+android.permissions = FOREGROUND_SERVICE
+...
+
+services = ServiceName:./path/to/your-service.py:foreground
+```
+
+The following old instructions didn't work for me on Kivy 2.0.0 (mService was None) and it might need to be updated.
+
 >Note: Last Updated 04SEP2017 in reference to changes for Kivy 1.10 and SDL2 boot strap.
 
 Create your service as normal in the folder service/ as main.py. 
