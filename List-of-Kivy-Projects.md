@@ -74,9 +74,9 @@
 * [[VideoPy:]]:Video Player
 * [[PyBird:|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]]:Simple game
 * [[AB12 Draw:|https://play.google.com/store/apps/details?id=org.pyabcd.pyabcd]]:A to Z and 0 to 100 Learning and Drawing App for kids 
-*[[Math Py Puzzle]]: Math Puzzle Game
-*[[VideoPy]]:Video Player
-*[[PyCar]]:Simple Car Game 
+* [[Math Py Puzzle]]: Math Puzzle Game
+* [[VideoPy]]:Video Player
+* [[PyCar]]:Simple Car Game 
 
 
 ## Kivy Apps in the Apple App Store
