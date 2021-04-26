@@ -71,9 +71,8 @@
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
 * [[Wormhole|https://play.google.com/store/apps/details?id=com.pavelsof.wormhole]]: An [[open-source|https://github.com/pavelsof/mobile-wormhole]] Android client for the Magic Wormhole protocol.
 * [[Virus Busters|https://play.google.com/store/apps/details?id=com.daytripper1989.virusbusters]]: A game to fight viruses in your area that uses augmented reality simulating the direction of the virus from your location.
-* [[VideoPy:]]:Video Player
-* [[PyBird:|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]]:Simple game
-* [[AB12 Draw:|https://play.google.com/store/apps/details?id=org.pyabcd.pyabcd]]:A to Z and 0 to 100 Learning and Drawing App for kids 
+* [[PyBird|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]]:Simple game
+* [[AB 12 Draw|https://play.google.com/store/apps/details?id=org.pyabcd.pyabcd]]:A to Z and 0 to 100 Learning and Drawing App for kids 
 * [[Math Py Puzzle]]: Math Puzzle Game
 * [[VideoPy]]: Simple Video Player
 * [[PyCar]]: Simple Car Game 
