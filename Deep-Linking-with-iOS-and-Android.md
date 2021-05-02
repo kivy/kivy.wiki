@@ -1,3 +1,8 @@
+There is an updated version in this repository: https://github.com/olivier-boesch/intent-demo-for-kivy
+I used the code below as a starting point
+
+----
+
 ## Summary
 
 * *author: Hunter Knight*
