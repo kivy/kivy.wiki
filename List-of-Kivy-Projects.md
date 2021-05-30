@@ -79,7 +79,7 @@
 * [[Math Py Puzzle]]: Math Puzzle Game
 * [[VideoPy]]: Simple Video Player
 * [[PyCar]]: Simple Car Game 
-*[[MoPhy Physics Test]]:App for physics test examination 
+* [[MoPhy Physics Test]]:App for physics test examination 
 
 
 ## Kivy Apps in the Apple App Store
