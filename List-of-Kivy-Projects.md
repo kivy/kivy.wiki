@@ -71,14 +71,15 @@
 * [[UQuiz|https://play.google.com/store/apps/details?id=org.sivaram.uquiz]]: A Universal Quiz App with more than 20 categories. By GrandmasterSivaram
 * [[Wormhole|https://play.google.com/store/apps/details?id=com.pavelsof.wormhole]]: An [[open-source|https://github.com/pavelsof/mobile-wormhole]] Android client for the Magic Wormhole protocol.
 * [[Virus Busters|https://play.google.com/store/apps/details?id=com.daytripper1989.virusbusters]]: A game to fight viruses in your area that uses augmented reality simulating the direction of the virus from your location.
-* [[PyBird|https://play.google.com/store/apps/details?id=org.flappypybird.flappypybird]]:Simple game
-* [[AB 12 Draw|https://play.google.com/store/apps/details?id=org.pyabcd.pyabcd]]:A to Z and 0 to 100 Learning and Drawing App for kids 
+* [[Pybird]]:Simple flappy bird game
+* [[AB 12 Draw]]:A to Z and 0 to 100 Learning and Drawing App for kids 
 * [[DiceWay|https://play.google.com/store/apps/details?id=com.tinkererway.diceway]]:Digital Version of Dice. 
 * [[The Dev Calc|https://play.google.com/store/apps/details?id=com.tinkererway.thedevcalc]]:Base Converter and ASCII table  
 * [[PomodoroWay|https://play.google.com/store/apps/details?id=com.tinkererway.pomodoroway]]:This app is inspired by Pomodoro Technique which is a time management method developed by Francesco Cirillo. 
 * [[Math Py Puzzle]]: Math Puzzle Game
 * [[VideoPy]]: Simple Video Player
 * [[PyCar]]: Simple Car Game 
+*[[MoPhy Physics Test]]:App for physics test examination 
 
 
 ## Kivy Apps in the Apple App Store
