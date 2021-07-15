@@ -60,7 +60,6 @@
 * [[MyPortfolio|https://play.google.com/store/apps/details?id=org.demaertelaere.myportfolio]]: MyPortfolio manages your financial portfolio of securities (stocks, funds, indexes, ...)
 * [[OSAVA|https://play.google.com/store/apps/details?id=org.nsit.osava]]: Operating System Algorithms Visualization App
 * [[Pyonic interpreter|https://play.google.com/store/apps/details?id=net.inclem.pyonicinterpreter]] A Python interpreter GUI
-* [[Quadropoly|https://play.google.com/store/apps/details?id=au.com.quadropoly.quadropoly]]: Classic Property Trading Game with state of the art AI trained on real monopoly games
 * [[RMAP|https://play.google.com/store/apps/details?id=org.test.rmap]]: collect weather data contributed by citizens; to make these data available for weather services and homeland security.
 * [[Rocket Kite|https://play.google.com/store/apps/details?id=rocketkite.rocketkite]]: Fly your rocket kite among the planets in this colorful space simulator (pure kivy, [[github|https://github.com/oOo0oOo/RocketKite]]). 
 * [[Say This|https://play.google.com/store/apps/details?id=net.clusterbleep.saythis]]: Text to speech app
