@@ -7,7 +7,6 @@
 * [[Particle Panda|https://www.youtube.com/watch?v=MOYxeLdQinA]] by [[Chaos Buffalo Labs|https://chaosbuffalo.wordpress.com/about/]]
 * [[Plane White|https://github.com/theoo/planewhite]] by [[Complex IT|http://www.complex.ch/]] and [[Carina Ow|http://carinaow.com/]] 
 * [[Processcraft|https://www.youtube.com/watch?v=9rk9OQLSoJw]] by [[Showgen Ltd|http://showgen.com/]] (broken link)
-* [[The noBOOTH|http://thenobooth.com/]] by [[Fresk interactive|http://fresk.co/]]
 * [[TicTacTouch|https://www.youtube.com/watch?v=FhRXAD8-UkE]] by Dominique Burnand and Livio Conzett
 * [[Touch Live|http://github.com/grmcom/touchlive/]] by Graham Comerford
 
