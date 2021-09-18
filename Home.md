@@ -1,7 +1,7 @@
 Installation, Documentation and Examples
 ----------------------------------------
 
-<a href="https://linkify.me/YWf348N"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/YWf348N">Kivy for Windows</a>
+<a href="https://linkify.me/MCvEr2Q"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/MCvEr2Q">Kivy for Windows</a>
 
 <a href="https://github.com/kivy/kivy/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/kivy/kivy/releases">Kivy for Mac</a>
 
