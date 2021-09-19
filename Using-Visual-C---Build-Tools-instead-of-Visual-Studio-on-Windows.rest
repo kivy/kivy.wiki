@@ -24,10 +24,18 @@ and can instead compile normally.
     :: optionally install GStreamer + headers
     python -m pip install kivy.deps.gstreamer kivy.deps.gstreamer_dev
 
-#. ``"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat"``
+#. Then Run 
 
-   For 64bit add ``x64`` at the end of the command. More options available
-   with ``--help``
+   ``"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\vcvarsall.bat"`` 
+
+
+   or for VS 2019 
+
+
+   ``"C:\Program Files (x86)\Microsoft Visual Studio\2019\BuildTools\VC\Auxiliary\Build\vcvarsall.bat"``
+
+
+   Add you architecture as the first argument (find it using ``--help``) 
 
 #. Set environment variables for compiler::
 
