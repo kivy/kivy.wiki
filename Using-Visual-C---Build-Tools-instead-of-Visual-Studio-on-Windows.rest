@@ -2,7 +2,7 @@ MSVC
 ~~~~
 
 .. |msvc| replace:: Visual C++ Build Tools
-.. _msvc: https://visualstudio.microsoft.com/fr/visual-cpp-build-tools/
+.. _msvc: https://visualstudio.microsoft.com/visual-cpp-build-tools/
 
 Environment
 ^^^^^^^^^^^
