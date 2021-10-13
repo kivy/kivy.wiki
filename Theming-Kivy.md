@@ -42,6 +42,9 @@ One of the main goals of the project is to make theming an application significa
 * Undocumented
 * Pioneering (few help resources available)
 
+## Status
+The project is not supported or developed
+
 ## Resources
 * [FlatKivy](https://github.com/Kovak/FlatKivy) is freely avilable on Kovaks [github account](https://github.com/Kovak).
 
@@ -57,6 +60,9 @@ One of the main goals of the project is to make theming an application significa
 ## Cons
 * KivyMD widgets are not as flexible in customizing their appearance as Kivy widgets
 * Possible performance drop on weak mobile devices
+
+## Status
+The project is supported by the KivyMD community
 
 # Rolling Your Own
 Of course, you are free to create you own widgets or override the graphical properties (both background images and drawing instructions) of the default widgets to create an entirely unique look and feel for your app. This works well for simple widgets, but can quickly become a lot of work when using more complex widgets.
