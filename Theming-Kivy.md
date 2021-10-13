@@ -48,6 +48,16 @@ One of the main goals of the project is to make theming an application significa
 # KivyMD
 [KivyMD](https://github.com/kivymd/KivyMD) - is a collection of Material Design compliant widgets for use with [Kivy](http://kivy.org), a framework for cross-platform, touch-enabled graphical applications. The project's goal is to approximate [Google's Material Design spec](https://material.io/design/introduction/) as close as possible without sacrificing ease of use or application performance. A preview can be found on [YouTube](https://www.youtube.com/c/KivyMD).
 
+## Pros
+* Modern looking
+* Scalable over different resolutions
+* Flexible
+* Based on Google usability studies
+
+## Cons
+* KivyMD widgets are not as flexible in customizing their appearance as Kivy widgets
+* Possible performance drop on weak mobile devices
+
 # Rolling Your Own
 Of course, you are free to create you own widgets or override the graphical properties (both background images and drawing instructions) of the default widgets to create an entirely unique look and feel for your app. This works well for simple widgets, but can quickly become a lot of work when using more complex widgets.
 
