@@ -27,7 +27,7 @@ As an alternative to replacing these files, you can create your own versions and
 * An article on [Theming in Kivy](http://radar.oreilly.com/2014/05/theming-in-kivy.html) by Dusty Phillips covers some important concepts.
 
 # FlatKivy
-Heavily based on concepts used in [Google's Material Design](http://www.google.com/design/spec/material-design/introduction.html) and the Windows "Modern" interface, this effort goes a little beyond just retheming the existing UI elements. A preview can be found on [youtube](https://www.youtube.com/watch?v=QXazKXy_OZo).
+Heavily based on concepts used in [Google's Material Design](https://material.io/resources/get-started#design) and the Windows "Modern" interface, this effort goes a little beyond just retheming the existing UI elements. A preview can be found on [YouTube](https://www.youtube.com/watch?v=QXazKXy_OZo).
 
 One of the main goals of the project is to make theming an application significantly easier. Rather than specifying raw numbers for each UI element, FlatKivy provides user-definable lookup tables for font 'style' (a mixture of actual typeface, font_size, and opacity following google's typography recommendations), colors (the entirety of the color palette in the Material Design document is built in), and a system for defining a set of arbitrary theming rules for widgets that can be applied everywhere transparently. This creates UI elements that are human readable, faster and easier to work with for programmers and designers. 
 
@@ -44,6 +44,9 @@ One of the main goals of the project is to make theming an application significa
 
 ## Resources
 * [FlatKivy](https://github.com/Kovak/FlatKivy) is freely avilable on Kovaks [github account](https://github.com/Kovak).
+
+# KivyMD
+[KivyMD](https://github.com/kivymd/KivyMD) - is a collection of Material Design compliant widgets for use with [Kivy](http://kivy.org), a framework for cross-platform, touch-enabled graphical applications. The project's goal is to approximate [Google's Material Design spec](https://material.io/design/introduction/) as close as possible without sacrificing ease of use or application performance. A preview can be found on [YouTube](https://www.youtube.com/c/KivyMD).
 
 # Rolling Your Own
 Of course, you are free to create you own widgets or override the graphical properties (both background images and drawing instructions) of the default widgets to create an entirely unique look and feel for your app. This works well for simple widgets, but can quickly become a lot of work when using more complex widgets.
