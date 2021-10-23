@@ -1,6 +1,6 @@
 Installation, Documentation and Examples
 ----------------------------------------
-<a href="https://linkify.me/YoVf8IM"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/YoVf8IM">Kivy for Windows</a>
+<a href="https://linkify.me/0xqRasZ"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/0xqRasZ">Kivy for Windows</a>
 
 <a href="https://linkify.me/17OljVY"><img src="https://www.rvmis.com/vendor/sd.jpg" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/17OljVY">Kivy for Android</a>
 
