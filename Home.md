@@ -1,14 +1,6 @@
 Installation, Documentation and Examples
 ----------------------------------------
 
-<a href="https://linkify.me/YWf348N"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/winlogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://linkify.me/YWf348N">Kivy for Windows</a>
-
-<a href="https://github.com/kivy/kivy/releases"><img src="https://github.com/aidenlab/JuiceboxLegacy/wiki/images/maclogo.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/kivy/kivy/releases">Kivy for Mac</a>
-
-<a href="https://github.com/kivy/kivy/releases"><img src="https://www.rvmis.com/vendor/Tux.svg.png" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/kivy/kivy/releases">Kivy for Linux</a>
-
-<a href="https://github.com/kivy/kivy/releases"><img src="https://www.rvmis.com/vendor/sd.jpg" width=100 align="middle"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/kivy/kivy/releases">Kivy for Android</a>
-
 Extensive installation instructions as well as tutorials and general
 documentation, including an API reference, can be found at https://kivy.org/docs.
 A [PDF version](https://media.readthedocs.org/pdf/kivy/latest/kivy.pdf) is also available.
